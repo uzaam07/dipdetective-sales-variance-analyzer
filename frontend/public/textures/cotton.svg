@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360" aria-hidden="true">
+  <filter id="cloud" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency="0.011" numOctaves="3" seed="7" stitchTiles="stitch"/>
+    <feColorMatrix type="matrix" values="0 0 0 0 0.55  0 0 0 0 0.47  0 0 0 0 0.38  0 0 0 0.16 -0.02"/>
+  </filter>
+  <filter id="grain" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency="0.92" numOctaves="2" seed="3" stitchTiles="stitch"/>
+    <feColorMatrix type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.38  0 0 0 0 0.30  0 0 0 0.09 -0.015"/>
+  </filter>
+  <rect width="360" height="360" filter="url(#cloud)"/>
+  <rect width="360" height="360" filter="url(#grain)"/>
+  <g fill="none" stroke="#8a7a66" stroke-width="0.6" stroke-linecap="round" opacity="0.16">
+    <path d="M34 52q9 -3 17 2M118 201q8 4 16 1M271 88q10 2 15 -4M205 301q-9 -2 -16 3M312 244q-8 3 -13 9M72 318q7 -5 14 -2M160 120q6 -5 13 -3M24 176q9 2 14 7M330 30q-7 4 -11 10"/>
+  </g>
+</svg>

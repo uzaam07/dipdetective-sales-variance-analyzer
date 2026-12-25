@@ -1,0 +1,78 @@
+:root {
+  color-scheme: light;
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  /* App scale, ratio 1.2. Nothing on screen is set smaller than 1rem, so there is no xs or sm step. */
+  --text-md: 1rem; --text-lg: 1.2rem; --text-xl: 1.44rem; --text-2xl: 1.728rem; --text-3xl: 2.074rem;
+  --text-display-s: 1.44rem; --text-display: 2.074rem; --text-section: 1.44rem; --text-title: 1.2rem; --text-lead: 1.2rem;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --container: 1440px; --gutter: 40px; --gap-columns: 32px; --sidebar-w: 17rem; --topbar-h: 3.75rem;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+
+  /* Coral, light: warm grey paper, cotton sheets on a felt desk, an ink board for the chrome. */
+  --color-paper: oklch(97% 0.006 55); --color-paper-2: oklch(94.5% 0.007 55); --color-paper-3: oklch(91.5% 0.009 55);
+  --color-ink: oklch(21% 0.012 38); --color-ink-2: oklch(29% 0.013 40); --color-muted: oklch(47% 0.013 45);
+  --color-rule: oklch(87% 0.009 55); --color-rule-2: oklch(76% 0.011 55);
+  --color-accent: oklch(74% 0.125 30); --color-accent-ink: oklch(21% 0.012 38); --color-coral-deep: oklch(54% 0.165 29); --color-focus: oklch(54% 0.17 30);
+  --color-cotton: oklch(98.8% 0.0045 80); --color-desk: oklch(94.3% 0.008 64); --color-print: oklch(23% 0.012 38);
+  --color-board: oklch(22% 0.011 40); --color-board-2: oklch(28% 0.012 40); --color-board-type: oklch(96.5% 0.006 70); --color-board-muted: oklch(78% 0.012 60); --color-board-rule: oklch(33% 0.012 40); --color-board-focus: oklch(82% 0.11 35);
+  --color-paid: oklch(52% 0.15 33);
+  --color-action: var(--color-board); --color-action-ink: var(--color-board-type);
+  --color-error: oklch(46% 0.19 27); --color-success: oklch(42% 0.12 150);
+  --color-tint: color-mix(in oklab, var(--color-ink) 6%, transparent);
+  --tex-cotton: url("/textures/cotton.svg"); --tex-desk: url("/textures/felt.svg"); --tex-ink: url("/textures/ink.svg");
+  --shade: 32% 0.03 50; --lit: 100% 0.005 80; --deep: 7% 0.01 40;
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif; --font-body: var(--font-display);
+  --font-outlier: "Geist Mono", ui-monospace, monospace;
+  --radius-card: 8px; --radius-input: 6px; --radius-pill: 999px; --radius-stock: 8px; --rule-hair: 1px; --rule-bar: 2px;
+  --shadow-card: 0 1px 2px oklch(20% 0.01 35 / 0.05);
+  --edge-stock: inset 0 1px 0 oklch(var(--lit) / 0.9), inset 0 -1px 0 oklch(var(--shade) / 0.07), 0 0 0 0.5px oklch(var(--shade) / 0.22), 0 1px 0 oklch(var(--shade) / 0.12);
+  --cast-stock: 6px 5px 10px -6px oklch(var(--shade) / 0.3); --cast-stock-lift: 12px 10px 18px -8px oklch(var(--shade) / 0.3);
+  --press-groove: inset 1px 1.5px 2px oklch(var(--shade) / 0.16), inset -1px -1px 0 oklch(var(--lit) / 0.9), 0 0 0 0.5px oklch(var(--shade) / 0.2);
+  --tracking-display: -0.03em; --display-weight: 700;
+}
+
+/* Dark counterpart: the same warm hue, the desk goes dark and the sheets are the lighter surface. */
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --color-paper: oklch(18% 0.010 50); --color-paper-2: oklch(22% 0.010 50); --color-paper-3: oklch(26% 0.011 50);
+  --color-ink: oklch(94% 0.008 70); --color-ink-2: oklch(87% 0.010 70); --color-muted: oklch(75% 0.012 60);
+  --color-rule: oklch(34% 0.010 50); --color-rule-2: oklch(46% 0.012 50);
+  --color-accent: oklch(76% 0.120 30); --color-accent-ink: oklch(20% 0.012 40); --color-coral-deep: oklch(80% 0.110 32); --color-focus: oklch(80% 0.130 32);
+  --color-cotton: oklch(25% 0.010 55); --color-desk: oklch(16.5% 0.009 50); --color-print: oklch(93% 0.008 70);
+  --color-board: oklch(12% 0.008 45); --color-board-2: oklch(19% 0.010 45); --color-board-type: oklch(93% 0.008 70); --color-board-muted: oklch(73% 0.012 60); --color-board-rule: oklch(25% 0.010 45); --color-board-focus: oklch(82% 0.11 35);
+  --color-paid: oklch(72% 0.140 33);
+  --color-action: oklch(93% 0.008 70); --color-action-ink: oklch(18% 0.010 40);
+  --color-error: oklch(74% 0.150 27); --color-success: oklch(75% 0.130 150);
+  --color-tint: color-mix(in oklab, var(--color-ink) 8%, transparent);
+  --shade: 5% 0.01 40; --lit: 42% 0.008 60; --deep: 3% 0.01 40;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    color-scheme: dark;
+    --color-paper: oklch(18% 0.010 50); --color-paper-2: oklch(22% 0.010 50); --color-paper-3: oklch(26% 0.011 50);
+    --color-ink: oklch(94% 0.008 70); --color-ink-2: oklch(87% 0.010 70); --color-muted: oklch(75% 0.012 60);
+    --color-rule: oklch(34% 0.010 50); --color-rule-2: oklch(46% 0.012 50);
+    --color-accent: oklch(76% 0.120 30); --color-accent-ink: oklch(20% 0.012 40); --color-coral-deep: oklch(80% 0.110 32); --color-focus: oklch(80% 0.130 32);
+    --color-cotton: oklch(25% 0.010 55); --color-desk: oklch(16.5% 0.009 50); --color-print: oklch(93% 0.008 70);
+    --color-board: oklch(12% 0.008 45); --color-board-2: oklch(19% 0.010 45); --color-board-type: oklch(93% 0.008 70); --color-board-muted: oklch(73% 0.012 60); --color-board-rule: oklch(25% 0.010 45); --color-board-focus: oklch(82% 0.11 35);
+    --color-paid: oklch(72% 0.140 33);
+    --color-action: oklch(93% 0.008 70); --color-action-ink: oklch(18% 0.010 40);
+    --color-error: oklch(74% 0.150 27); --color-success: oklch(75% 0.130 150);
+    --color-tint: color-mix(in oklab, var(--color-ink) 8%, transparent);
+    --shade: 5% 0.01 40; --lit: 42% 0.008 60; --deep: 3% 0.01 40;
+  }
+}
+
+/* On paper: the same ink on white stock, no texture, no shadow, whatever the screen theme was. */
+@media print {
+  :root:root:root {
+    color-scheme: light;
+    --color-paper: oklch(99.5% 0.003 80); --color-paper-2: oklch(99.5% 0.003 80); --color-paper-3: oklch(99.5% 0.003 80);
+    --color-cotton: oklch(99.5% 0.003 80); --color-desk: oklch(99.5% 0.003 80);
+    --color-ink: oklch(18% 0.010 40); --color-ink-2: oklch(18% 0.010 40); --color-print: oklch(18% 0.010 40); --color-muted: oklch(36% 0.012 45);
+    --color-rule: oklch(78% 0.010 55); --color-rule-2: oklch(40% 0.012 50); --color-tint: transparent;
+    --color-action: oklch(22% 0.011 40); --color-action-ink: oklch(96.5% 0.006 70); --color-error: oklch(42% 0.190 27); --color-success: oklch(38% 0.120 150); --color-accent: oklch(52% 0.160 30); --color-accent-ink: oklch(99.5% 0.003 80); --color-coral-deep: oklch(45% 0.160 29); --color-paid: oklch(48% 0.150 33);
+    --tex-cotton: none; --tex-desk: none; --edge-stock: none; --cast-stock: none; --cast-stock-lift: none; --shadow-card: none;
+  }
+}

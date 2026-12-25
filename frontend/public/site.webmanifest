@@ -1,0 +1,13 @@
+{
+  "name": "DipDetective",
+  "short_name": "DipDetective",
+  "description": "Upload a sales file and get a plain-English explanation of why sales moved.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f3efe9",
+  "theme_color": "#1f1917",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

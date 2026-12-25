@@ -1,0 +1,1657 @@
+Date,Product,Region,Quantity,Revenue
+2026-08-01,Rice,Coimbatore,53,3286
+2026-08-01,Rice,Salem,48,2976
+2026-08-01,Rice,Madurai,50,3100
+2026-08-01,Cooking Oil,Coimbatore,15,2700
+2026-08-01,Cooking Oil,Salem,16,2880
+2026-08-01,Cooking Oil,Madurai,16,2880
+2026-08-01,Sugar,Coimbatore,35,1680
+2026-08-01,Sugar,Salem,30,1440
+2026-08-01,Sugar,Madurai,32,1536
+2026-08-01,Tea,Coimbatore,18,2160
+2026-08-01,Tea,Salem,19,2280
+2026-08-01,Tea,Madurai,20,2400
+2026-08-01,Biscuits,Coimbatore,42,1260
+2026-08-01,Biscuits,Salem,43,1290
+2026-08-01,Biscuits,Madurai,47,1410
+2026-08-01,Soap,Coimbatore,26,1092
+2026-08-01,Soap,Salem,25,1050
+2026-08-01,Soap,Madurai,26,1092
+2026-08-02,Rice,Coimbatore,55,3410
+2026-08-02,Rice,Salem,48,2976
+2026-08-02,Rice,Madurai,55,3410
+2026-08-02,Cooking Oil,Coimbatore,16,2880
+2026-08-02,Cooking Oil,Salem,15,2700
+2026-08-02,Cooking Oil,Madurai,15,2700
+2026-08-02,Sugar,Coimbatore,35,1680
+2026-08-02,Sugar,Salem,32,1536
+2026-08-02,Sugar,Madurai,30,1440
+2026-08-02,Tea,Coimbatore,18,2160
+2026-08-02,Tea,Salem,21,2520
+2026-08-02,Tea,Madurai,20,2400
+2026-08-02,Biscuits,Coimbatore,48,1440
+2026-08-02,Biscuits,Salem,47,1410
+2026-08-02,Biscuits,Madurai,46,1380
+2026-08-02,Soap,Coimbatore,28,1176
+2026-08-02,Soap,Salem,25,1050
+2026-08-02,Soap,Madurai,26,1092
+2026-08-03,Rice,Coimbatore,42,2604
+2026-08-03,Rice,Salem,41,2542
+2026-08-03,Rice,Madurai,42,2604
+2026-08-03,Cooking Oil,Coimbatore,12,2160
+2026-08-03,Cooking Oil,Salem,12,2160
+2026-08-03,Cooking Oil,Madurai,11,1980
+2026-08-03,Sugar,Coimbatore,24,1152
+2026-08-03,Sugar,Salem,24,1152
+2026-08-03,Sugar,Madurai,23,1104
+2026-08-03,Tea,Coimbatore,14,1680
+2026-08-03,Tea,Salem,14,1680
+2026-08-03,Tea,Madurai,14,1680
+2026-08-03,Biscuits,Coimbatore,36,1080
+2026-08-03,Biscuits,Salem,34,1020
+2026-08-03,Biscuits,Madurai,34,1020
+2026-08-03,Soap,Coimbatore,19,798
+2026-08-03,Soap,Salem,19,798
+2026-08-03,Soap,Madurai,21,882
+2026-08-04,Rice,Coimbatore,41,2542
+2026-08-04,Rice,Salem,41,2542
+2026-08-04,Rice,Madurai,38,2356
+2026-08-04,Cooking Oil,Coimbatore,12,2160
+2026-08-04,Cooking Oil,Salem,11,1980
+2026-08-04,Cooking Oil,Madurai,12,2160
+2026-08-04,Sugar,Coimbatore,27,1296
+2026-08-04,Sugar,Salem,26,1248
+2026-08-04,Sugar,Madurai,25,1200
+2026-08-04,Tea,Coimbatore,15,1800
+2026-08-04,Tea,Salem,16,1920
+2026-08-04,Tea,Madurai,16,1920
+2026-08-04,Biscuits,Coimbatore,33,990
+2026-08-04,Biscuits,Salem,32,960
+2026-08-04,Biscuits,Madurai,34,1020
+2026-08-04,Soap,Coimbatore,19,798
+2026-08-04,Soap,Salem,19,798
+2026-08-04,Soap,Madurai,21,882
+2026-08-05,Rice,Coimbatore,42,2604
+2026-08-05,Rice,Salem,39,2418
+2026-08-05,Rice,Madurai,41,2542
+2026-08-05,Cooking Oil,Coimbatore,12,2160
+2026-08-05,Cooking Oil,Salem,13,2340
+2026-08-05,Cooking Oil,Madurai,12,2160
+2026-08-05,Sugar,Coimbatore,24,1152
+2026-08-05,Sugar,Salem,24,1152
+2026-08-05,Sugar,Madurai,25,1200
+2026-08-05,Tea,Coimbatore,14,1680
+2026-08-05,Tea,Salem,15,1800
+2026-08-05,Tea,Madurai,16,1920
+2026-08-05,Biscuits,Coimbatore,34,1020
+2026-08-05,Biscuits,Salem,33,990
+2026-08-05,Biscuits,Madurai,38,1140
+2026-08-05,Soap,Coimbatore,20,840
+2026-08-05,Soap,Salem,19,798
+2026-08-05,Soap,Madurai,19,798
+2026-08-06,Rice,Coimbatore,38,2356
+2026-08-06,Rice,Salem,41,2542
+2026-08-06,Rice,Madurai,42,2604
+2026-08-06,Cooking Oil,Coimbatore,12,2160
+2026-08-06,Cooking Oil,Salem,11,1980
+2026-08-06,Cooking Oil,Madurai,12,2160
+2026-08-06,Sugar,Coimbatore,27,1296
+2026-08-06,Sugar,Salem,25,1200
+2026-08-06,Sugar,Madurai,27,1296
+2026-08-06,Tea,Coimbatore,16,1920
+2026-08-06,Tea,Salem,14,1680
+2026-08-06,Tea,Madurai,16,1920
+2026-08-06,Biscuits,Coimbatore,36,1080
+2026-08-06,Biscuits,Salem,35,1050
+2026-08-06,Biscuits,Madurai,34,1020
+2026-08-06,Soap,Coimbatore,20,840
+2026-08-06,Soap,Salem,19,798
+2026-08-06,Soap,Madurai,20,840
+2026-08-07,Rice,Coimbatore,40,2480
+2026-08-07,Rice,Salem,43,2666
+2026-08-07,Rice,Madurai,42,2604
+2026-08-07,Cooking Oil,Coimbatore,12,2160
+2026-08-07,Cooking Oil,Salem,12,2160
+2026-08-07,Cooking Oil,Madurai,11,1980
+2026-08-07,Sugar,Coimbatore,27,1296
+2026-08-07,Sugar,Salem,26,1248
+2026-08-07,Sugar,Madurai,24,1152
+2026-08-07,Tea,Coimbatore,15,1800
+2026-08-07,Tea,Salem,15,1800
+2026-08-07,Tea,Madurai,14,1680
+2026-08-07,Biscuits,Coimbatore,36,1080
+2026-08-07,Biscuits,Salem,35,1050
+2026-08-07,Biscuits,Madurai,37,1110
+2026-08-07,Soap,Coimbatore,20,840
+2026-08-07,Soap,Salem,18,756
+2026-08-07,Soap,Madurai,19,798
+2026-08-08,Rice,Coimbatore,48,2976
+2026-08-08,Rice,Salem,56,3472
+2026-08-08,Rice,Madurai,55,3410
+2026-08-08,Cooking Oil,Coimbatore,16,2880
+2026-08-08,Cooking Oil,Salem,15,2700
+2026-08-08,Cooking Oil,Madurai,14,2520
+2026-08-08,Sugar,Coimbatore,34,1632
+2026-08-08,Sugar,Salem,35,1680
+2026-08-08,Sugar,Madurai,30,1440
+2026-08-08,Tea,Coimbatore,19,2280
+2026-08-08,Tea,Salem,18,2160
+2026-08-08,Tea,Madurai,20,2400
+2026-08-08,Biscuits,Coimbatore,47,1410
+2026-08-08,Biscuits,Salem,43,1290
+2026-08-08,Biscuits,Madurai,45,1350
+2026-08-08,Soap,Coimbatore,26,1092
+2026-08-08,Soap,Salem,25,1050
+2026-08-08,Soap,Madurai,28,1176
+2026-08-09,Rice,Coimbatore,51,3162
+2026-08-09,Rice,Salem,50,3100
+2026-08-09,Rice,Madurai,52,3224
+2026-08-09,Cooking Oil,Coimbatore,16,2880
+2026-08-09,Cooking Oil,Salem,15,2700
+2026-08-09,Cooking Oil,Madurai,15,2700
+2026-08-09,Sugar,Coimbatore,35,1680
+2026-08-09,Sugar,Salem,33,1584
+2026-08-09,Sugar,Madurai,32,1536
+2026-08-09,Tea,Coimbatore,20,2400
+2026-08-09,Tea,Salem,18,2160
+2026-08-09,Tea,Madurai,19,2280
+2026-08-09,Biscuits,Coimbatore,44,1320
+2026-08-09,Biscuits,Salem,46,1380
+2026-08-09,Biscuits,Madurai,44,1320
+2026-08-09,Soap,Coimbatore,25,1050
+2026-08-09,Soap,Salem,24,1008
+2026-08-09,Soap,Madurai,27,1134
+2026-08-10,Rice,Coimbatore,38,2356
+2026-08-10,Rice,Salem,43,2666
+2026-08-10,Rice,Madurai,42,2604
+2026-08-10,Cooking Oil,Coimbatore,11,1980
+2026-08-10,Cooking Oil,Salem,11,1980
+2026-08-10,Cooking Oil,Madurai,12,2160
+2026-08-10,Sugar,Coimbatore,24,1152
+2026-08-10,Sugar,Salem,24,1152
+2026-08-10,Sugar,Madurai,27,1296
+2026-08-10,Tea,Coimbatore,15,1800
+2026-08-10,Tea,Salem,15,1800
+2026-08-10,Tea,Madurai,16,1920
+2026-08-10,Biscuits,Coimbatore,37,1110
+2026-08-10,Biscuits,Salem,33,990
+2026-08-10,Biscuits,Madurai,33,990
+2026-08-10,Soap,Coimbatore,20,840
+2026-08-10,Soap,Salem,20,840
+2026-08-10,Soap,Madurai,20,840
+2026-08-11,Rice,Coimbatore,41,2542
+2026-08-11,Rice,Salem,41,2542
+2026-08-11,Rice,Madurai,43,2666
+2026-08-11,Cooking Oil,Coimbatore,11,1980
+2026-08-11,Cooking Oil,Salem,12,2160
+2026-08-11,Cooking Oil,Madurai,12,2160
+2026-08-11,Sugar,Coimbatore,26,1248
+2026-08-11,Sugar,Salem,24,1152
+2026-08-11,Sugar,Madurai,24,1152
+2026-08-11,Tea,Coimbatore,15,1800
+2026-08-11,Tea,Salem,15,1800
+2026-08-11,Tea,Madurai,14,1680
+2026-08-11,Biscuits,Coimbatore,34,1020
+2026-08-11,Biscuits,Salem,37,1110
+2026-08-11,Biscuits,Madurai,35,1050
+2026-08-11,Soap,Coimbatore,21,882
+2026-08-11,Soap,Salem,20,840
+2026-08-11,Soap,Madurai,19,798
+2026-08-12,Rice,Coimbatore,43,2666
+2026-08-12,Rice,Salem,42,2604
+2026-08-12,Rice,Madurai,43,2666
+2026-08-12,Cooking Oil,Coimbatore,13,2340
+2026-08-12,Cooking Oil,Salem,13,2340
+2026-08-12,Cooking Oil,Madurai,11,1980
+2026-08-12,Sugar,Coimbatore,25,1200
+2026-08-12,Sugar,Salem,24,1152
+2026-08-12,Sugar,Madurai,25,1200
+2026-08-12,Tea,Coimbatore,14,1680
+2026-08-12,Tea,Salem,15,1800
+2026-08-12,Tea,Madurai,16,1920
+2026-08-12,Biscuits,Coimbatore,34,1020
+2026-08-12,Biscuits,Salem,37,1110
+2026-08-12,Biscuits,Madurai,35,1050
+2026-08-12,Soap,Coimbatore,20,840
+2026-08-12,Soap,Salem,21,882
+2026-08-12,Soap,Madurai,22,924
+2026-08-13,Rice,Coimbatore,40,2480
+2026-08-13,Rice,Salem,41,2542
+2026-08-13,Rice,Madurai,38,2356
+2026-08-13,Cooking Oil,Coimbatore,12,2160
+2026-08-13,Cooking Oil,Salem,13,2340
+2026-08-13,Cooking Oil,Madurai,12,2160
+2026-08-13,Sugar,Coimbatore,25,1200
+2026-08-13,Sugar,Salem,26,1248
+2026-08-13,Sugar,Madurai,23,1104
+2026-08-13,Tea,Coimbatore,15,1800
+2026-08-13,Tea,Salem,15,1800
+2026-08-13,Tea,Madurai,16,1920
+2026-08-13,Biscuits,Coimbatore,33,990
+2026-08-13,Biscuits,Salem,38,1140
+2026-08-13,Biscuits,Madurai,33,990
+2026-08-13,Soap,Coimbatore,19,798
+2026-08-13,Soap,Salem,20,840
+2026-08-13,Soap,Madurai,21,882
+2026-08-14,Rice,Coimbatore,38,2356
+2026-08-14,Rice,Salem,38,2356
+2026-08-14,Rice,Madurai,42,2604
+2026-08-14,Cooking Oil,Coimbatore,12,2160
+2026-08-14,Cooking Oil,Salem,12,2160
+2026-08-14,Cooking Oil,Madurai,12,2160
+2026-08-14,Sugar,Coimbatore,25,1200
+2026-08-14,Sugar,Salem,25,1200
+2026-08-14,Sugar,Madurai,25,1200
+2026-08-14,Tea,Coimbatore,16,1920
+2026-08-14,Tea,Salem,14,1680
+2026-08-14,Tea,Madurai,16,1920
+2026-08-14,Biscuits,Coimbatore,34,1020
+2026-08-14,Biscuits,Salem,34,1020
+2026-08-14,Biscuits,Madurai,36,1080
+2026-08-14,Soap,Coimbatore,19,798
+2026-08-14,Soap,Salem,19,798
+2026-08-14,Soap,Madurai,21,882
+2026-08-15,Rice,Coimbatore,48,2976
+2026-08-15,Rice,Salem,52,3224
+2026-08-15,Rice,Madurai,56,3472
+2026-08-15,Cooking Oil,Coimbatore,17,3060
+2026-08-15,Cooking Oil,Salem,15,2700
+2026-08-15,Cooking Oil,Madurai,15,2700
+2026-08-15,Sugar,Coimbatore,31,1488
+2026-08-15,Sugar,Salem,35,1680
+2026-08-15,Sugar,Madurai,34,1632
+2026-08-15,Tea,Coimbatore,21,2520
+2026-08-15,Tea,Salem,19,2280
+2026-08-15,Tea,Madurai,18,2160
+2026-08-15,Biscuits,Coimbatore,48,1440
+2026-08-15,Biscuits,Salem,47,1410
+2026-08-15,Biscuits,Madurai,46,1380
+2026-08-15,Soap,Coimbatore,28,1176
+2026-08-15,Soap,Salem,27,1134
+2026-08-15,Soap,Madurai,24,1008
+2026-08-16,Rice,Coimbatore,55,3410
+2026-08-16,Rice,Salem,50,3100
+2026-08-16,Rice,Madurai,53,3286
+2026-08-16,Cooking Oil,Coimbatore,17,3060
+2026-08-16,Cooking Oil,Salem,15,2700
+2026-08-16,Cooking Oil,Madurai,15,2700
+2026-08-16,Sugar,Coimbatore,30,1440
+2026-08-16,Sugar,Salem,33,1584
+2026-08-16,Sugar,Madurai,31,1488
+2026-08-16,Tea,Coimbatore,20,2400
+2026-08-16,Tea,Salem,20,2400
+2026-08-16,Tea,Madurai,19,2280
+2026-08-16,Biscuits,Coimbatore,46,1380
+2026-08-16,Biscuits,Salem,44,1320
+2026-08-16,Biscuits,Madurai,45,1350
+2026-08-16,Soap,Coimbatore,28,1176
+2026-08-16,Soap,Salem,27,1134
+2026-08-16,Soap,Madurai,24,1008
+2026-08-17,Rice,Coimbatore,40,2480
+2026-08-17,Rice,Salem,39,2418
+2026-08-17,Rice,Madurai,37,2294
+2026-08-17,Cooking Oil,Coimbatore,13,2340
+2026-08-17,Cooking Oil,Salem,12,2160
+2026-08-17,Cooking Oil,Madurai,12,2160
+2026-08-17,Sugar,Coimbatore,26,1248
+2026-08-17,Sugar,Salem,25,1200
+2026-08-17,Sugar,Madurai,25,1200
+2026-08-17,Tea,Coimbatore,14,1680
+2026-08-17,Tea,Salem,14,1680
+2026-08-17,Tea,Madurai,16,1920
+2026-08-17,Biscuits,Coimbatore,37,1110
+2026-08-17,Biscuits,Salem,35,1050
+2026-08-17,Biscuits,Madurai,37,1110
+2026-08-17,Soap,Coimbatore,20,840
+2026-08-17,Soap,Salem,19,798
+2026-08-17,Soap,Madurai,19,798
+2026-08-18,Rice,Coimbatore,39,2418
+2026-08-18,Rice,Salem,43,2666
+2026-08-18,Rice,Madurai,42,2604
+2026-08-18,Cooking Oil,Coimbatore,13,2340
+2026-08-18,Cooking Oil,Salem,13,2340
+2026-08-18,Cooking Oil,Madurai,11,1980
+2026-08-18,Sugar,Coimbatore,24,1152
+2026-08-18,Sugar,Salem,23,1104
+2026-08-18,Sugar,Madurai,26,1248
+2026-08-18,Tea,Coimbatore,16,1920
+2026-08-18,Tea,Salem,15,1800
+2026-08-18,Tea,Madurai,15,1800
+2026-08-18,Biscuits,Coimbatore,33,990
+2026-08-18,Biscuits,Salem,37,1110
+2026-08-18,Biscuits,Madurai,37,1110
+2026-08-18,Soap,Coimbatore,22,924
+2026-08-18,Soap,Salem,21,882
+2026-08-18,Soap,Madurai,21,882
+2026-08-19,Rice,Coimbatore,37,2294
+2026-08-19,Rice,Salem,42,2604
+2026-08-19,Rice,Madurai,39,2418
+2026-08-19,Cooking Oil,Coimbatore,13,2340
+2026-08-19,Cooking Oil,Salem,13,2340
+2026-08-19,Cooking Oil,Madurai,13,2340
+2026-08-19,Sugar,Coimbatore,26,1248
+2026-08-19,Sugar,Salem,24,1152
+2026-08-19,Sugar,Madurai,26,1248
+2026-08-19,Tea,Coimbatore,14,1680
+2026-08-19,Tea,Salem,16,1920
+2026-08-19,Tea,Madurai,16,1920
+2026-08-19,Biscuits,Coimbatore,33,990
+2026-08-19,Biscuits,Salem,37,1110
+2026-08-19,Biscuits,Madurai,35,1050
+2026-08-19,Soap,Coimbatore,19,798
+2026-08-19,Soap,Salem,21,882
+2026-08-19,Soap,Madurai,19,798
+2026-08-20,Rice,Coimbatore,37,2294
+2026-08-20,Rice,Salem,38,2356
+2026-08-20,Rice,Madurai,39,2418
+2026-08-20,Cooking Oil,Coimbatore,13,2340
+2026-08-20,Cooking Oil,Salem,13,2340
+2026-08-20,Cooking Oil,Madurai,12,2160
+2026-08-20,Sugar,Coimbatore,26,1248
+2026-08-20,Sugar,Salem,25,1200
+2026-08-20,Sugar,Madurai,27,1296
+2026-08-20,Tea,Coimbatore,15,1800
+2026-08-20,Tea,Salem,16,1920
+2026-08-20,Tea,Madurai,14,1680
+2026-08-20,Biscuits,Coimbatore,38,1140
+2026-08-20,Biscuits,Salem,33,990
+2026-08-20,Biscuits,Madurai,38,1140
+2026-08-20,Soap,Coimbatore,19,798
+2026-08-20,Soap,Salem,19,798
+2026-08-20,Soap,Madurai,20,840
+2026-08-21,Rice,Coimbatore,41,2542
+2026-08-21,Rice,Salem,39,2418
+2026-08-21,Rice,Madurai,41,2542
+2026-08-21,Cooking Oil,Coimbatore,12,2160
+2026-08-21,Cooking Oil,Salem,12,2160
+2026-08-21,Cooking Oil,Madurai,12,2160
+2026-08-21,Sugar,Coimbatore,24,1152
+2026-08-21,Sugar,Salem,26,1248
+2026-08-21,Sugar,Madurai,23,1104
+2026-08-21,Tea,Coimbatore,16,1920
+2026-08-21,Tea,Salem,15,1800
+2026-08-21,Tea,Madurai,16,1920
+2026-08-21,Biscuits,Coimbatore,36,1080
+2026-08-21,Biscuits,Salem,36,1080
+2026-08-21,Biscuits,Madurai,34,1020
+2026-08-21,Soap,Coimbatore,19,798
+2026-08-21,Soap,Salem,21,882
+2026-08-21,Soap,Madurai,19,798
+2026-08-22,Rice,Coimbatore,50,3100
+2026-08-22,Rice,Salem,55,3410
+2026-08-22,Rice,Madurai,54,3348
+2026-08-22,Cooking Oil,Coimbatore,15,2700
+2026-08-22,Cooking Oil,Salem,15,2700
+2026-08-22,Cooking Oil,Madurai,15,2700
+2026-08-22,Sugar,Coimbatore,32,1536
+2026-08-22,Sugar,Salem,31,1488
+2026-08-22,Sugar,Madurai,31,1488
+2026-08-22,Tea,Coimbatore,19,2280
+2026-08-22,Tea,Salem,21,2520
+2026-08-22,Tea,Madurai,20,2400
+2026-08-22,Biscuits,Coimbatore,48,1440
+2026-08-22,Biscuits,Salem,46,1380
+2026-08-22,Biscuits,Madurai,44,1320
+2026-08-22,Soap,Coimbatore,26,1092
+2026-08-22,Soap,Salem,24,1008
+2026-08-22,Soap,Madurai,25,1050
+2026-08-23,Rice,Coimbatore,51,3162
+2026-08-23,Rice,Salem,53,3286
+2026-08-23,Rice,Madurai,53,3286
+2026-08-23,Cooking Oil,Coimbatore,16,2880
+2026-08-23,Cooking Oil,Salem,15,2700
+2026-08-23,Cooking Oil,Madurai,15,2700
+2026-08-23,Sugar,Coimbatore,32,1536
+2026-08-23,Sugar,Salem,35,1680
+2026-08-23,Sugar,Madurai,34,1632
+2026-08-23,Tea,Coimbatore,18,2160
+2026-08-23,Tea,Salem,18,2160
+2026-08-23,Tea,Madurai,20,2400
+2026-08-23,Biscuits,Coimbatore,46,1380
+2026-08-23,Biscuits,Salem,44,1320
+2026-08-23,Biscuits,Madurai,48,1440
+2026-08-23,Soap,Coimbatore,27,1134
+2026-08-23,Soap,Salem,27,1134
+2026-08-23,Soap,Madurai,25,1050
+2026-08-24,Rice,Coimbatore,38,2356
+2026-08-24,Rice,Salem,37,2294
+2026-08-24,Rice,Madurai,38,2356
+2026-08-24,Cooking Oil,Coimbatore,12,2160
+2026-08-24,Cooking Oil,Salem,13,2340
+2026-08-24,Cooking Oil,Madurai,11,1980
+2026-08-24,Sugar,Coimbatore,25,1200
+2026-08-24,Sugar,Salem,26,1248
+2026-08-24,Sugar,Madurai,24,1152
+2026-08-24,Tea,Coimbatore,15,1800
+2026-08-24,Tea,Salem,15,1800
+2026-08-24,Tea,Madurai,14,1680
+2026-08-24,Biscuits,Coimbatore,36,1080
+2026-08-24,Biscuits,Salem,32,960
+2026-08-24,Biscuits,Madurai,36,1080
+2026-08-24,Soap,Coimbatore,21,882
+2026-08-24,Soap,Salem,19,798
+2026-08-24,Soap,Madurai,20,840
+2026-08-25,Rice,Coimbatore,38,2356
+2026-08-25,Rice,Salem,43,2666
+2026-08-25,Rice,Madurai,40,2480
+2026-08-25,Cooking Oil,Coimbatore,11,1980
+2026-08-25,Cooking Oil,Salem,12,2160
+2026-08-25,Cooking Oil,Madurai,13,2340
+2026-08-25,Sugar,Coimbatore,25,1200
+2026-08-25,Sugar,Salem,26,1248
+2026-08-25,Sugar,Madurai,26,1248
+2026-08-25,Tea,Coimbatore,16,1920
+2026-08-25,Tea,Salem,15,1800
+2026-08-25,Tea,Madurai,16,1920
+2026-08-25,Biscuits,Coimbatore,37,1110
+2026-08-25,Biscuits,Salem,36,1080
+2026-08-25,Biscuits,Madurai,36,1080
+2026-08-25,Soap,Coimbatore,20,840
+2026-08-25,Soap,Salem,21,882
+2026-08-25,Soap,Madurai,20,840
+2026-08-26,Rice,Coimbatore,43,2666
+2026-08-26,Rice,Salem,42,2604
+2026-08-26,Rice,Madurai,40,2480
+2026-08-26,Cooking Oil,Coimbatore,12,2160
+2026-08-26,Cooking Oil,Salem,12,2160
+2026-08-26,Cooking Oil,Madurai,12,2160
+2026-08-26,Sugar,Coimbatore,26,1248
+2026-08-26,Sugar,Salem,25,1200
+2026-08-26,Sugar,Madurai,26,1248
+2026-08-26,Tea,Coimbatore,14,1680
+2026-08-26,Tea,Salem,14,1680
+2026-08-26,Tea,Madurai,14,1680
+2026-08-26,Biscuits,Coimbatore,34,1020
+2026-08-26,Biscuits,Salem,34,1020
+2026-08-26,Biscuits,Madurai,35,1050
+2026-08-26,Soap,Coimbatore,19,798
+2026-08-26,Soap,Salem,19,798
+2026-08-26,Soap,Madurai,21,882
+2026-08-27,Rice,Coimbatore,41,2542
+2026-08-27,Rice,Salem,37,2294
+2026-08-27,Rice,Madurai,39,2418
+2026-08-27,Cooking Oil,Coimbatore,12,2160
+2026-08-27,Cooking Oil,Salem,12,2160
+2026-08-27,Cooking Oil,Madurai,11,1980
+2026-08-27,Sugar,Coimbatore,25,1200
+2026-08-27,Sugar,Salem,27,1296
+2026-08-27,Sugar,Madurai,25,1200
+2026-08-27,Tea,Coimbatore,15,1800
+2026-08-27,Tea,Salem,16,1920
+2026-08-27,Tea,Madurai,16,1920
+2026-08-27,Biscuits,Coimbatore,34,1020
+2026-08-27,Biscuits,Salem,32,960
+2026-08-27,Biscuits,Madurai,34,1020
+2026-08-27,Soap,Coimbatore,21,882
+2026-08-27,Soap,Salem,21,882
+2026-08-27,Soap,Madurai,21,882
+2026-08-28,Rice,Coimbatore,39,2418
+2026-08-28,Rice,Salem,42,2604
+2026-08-28,Rice,Madurai,40,2480
+2026-08-28,Cooking Oil,Coimbatore,12,2160
+2026-08-28,Cooking Oil,Salem,11,1980
+2026-08-28,Cooking Oil,Madurai,11,1980
+2026-08-28,Sugar,Coimbatore,25,1200
+2026-08-28,Sugar,Salem,23,1104
+2026-08-28,Sugar,Madurai,24,1152
+2026-08-28,Tea,Coimbatore,15,1800
+2026-08-28,Tea,Salem,15,1800
+2026-08-28,Tea,Madurai,14,1680
+2026-08-28,Biscuits,Coimbatore,35,1050
+2026-08-28,Biscuits,Salem,33,990
+2026-08-28,Biscuits,Madurai,36,1080
+2026-08-28,Soap,Coimbatore,18,756
+2026-08-28,Soap,Salem,20,840
+2026-08-28,Soap,Madurai,20,840
+2026-08-29,Rice,Coimbatore,48,2976
+2026-08-29,Rice,Salem,53,3286
+2026-08-29,Rice,Madurai,49,3038
+2026-08-29,Cooking Oil,Coimbatore,16,2880
+2026-08-29,Cooking Oil,Salem,14,2520
+2026-08-29,Cooking Oil,Madurai,15,2700
+2026-08-29,Sugar,Coimbatore,31,1488
+2026-08-29,Sugar,Salem,32,1536
+2026-08-29,Sugar,Madurai,34,1632
+2026-08-29,Tea,Coimbatore,19,2280
+2026-08-29,Tea,Salem,20,2400
+2026-08-29,Tea,Madurai,21,2520
+2026-08-29,Biscuits,Coimbatore,44,1320
+2026-08-29,Biscuits,Salem,42,1260
+2026-08-29,Biscuits,Madurai,42,1260
+2026-08-29,Soap,Coimbatore,26,1092
+2026-08-29,Soap,Salem,28,1176
+2026-08-29,Soap,Madurai,25,1050
+2026-08-30,Rice,Coimbatore,53,3286
+2026-08-30,Rice,Salem,54,3348
+2026-08-30,Rice,Madurai,53,3286
+2026-08-30,Cooking Oil,Coimbatore,16,2880
+2026-08-30,Cooking Oil,Salem,17,3060
+2026-08-30,Cooking Oil,Madurai,15,2700
+2026-08-30,Sugar,Coimbatore,30,1440
+2026-08-30,Sugar,Salem,31,1488
+2026-08-30,Sugar,Madurai,31,1488
+2026-08-30,Tea,Coimbatore,20,2400
+2026-08-30,Tea,Salem,20,2400
+2026-08-30,Tea,Madurai,19,2280
+2026-08-30,Biscuits,Coimbatore,47,1410
+2026-08-30,Biscuits,Salem,47,1410
+2026-08-30,Biscuits,Madurai,43,1290
+2026-08-30,Soap,Coimbatore,26,1092
+2026-08-30,Soap,Salem,27,1134
+2026-08-30,Soap,Madurai,24,1008
+2026-08-31,Rice,Coimbatore,42,2604
+2026-08-31,Rice,Salem,43,2666
+2026-08-31,Rice,Madurai,37,2294
+2026-08-31,Cooking Oil,Coimbatore,11,1980
+2026-08-31,Cooking Oil,Salem,12,2160
+2026-08-31,Cooking Oil,Madurai,12,2160
+2026-08-31,Sugar,Coimbatore,27,1296
+2026-08-31,Sugar,Salem,25,1200
+2026-08-31,Sugar,Madurai,26,1248
+2026-08-31,Tea,Coimbatore,14,1680
+2026-08-31,Tea,Salem,15,1800
+2026-08-31,Tea,Madurai,15,1800
+2026-08-31,Biscuits,Coimbatore,33,990
+2026-08-31,Biscuits,Salem,37,1110
+2026-08-31,Biscuits,Madurai,37,1110
+2026-08-31,Soap,Coimbatore,20,840
+2026-08-31,Soap,Salem,19,798
+2026-08-31,Soap,Madurai,22,924
+2026-09-01,Rice,Coimbatore,42,2604
+2026-09-01,Rice,Salem,39,2418
+2026-09-01,Rice,Madurai,40,2480
+2026-09-01,Cooking Oil,Coimbatore,12,2160
+2026-09-01,Cooking Oil,Salem,12,2160
+2026-09-01,Cooking Oil,Madurai,12,2160
+2026-09-01,Sugar,Coimbatore,26,1248
+2026-09-01,Sugar,Salem,26,1248
+2026-09-01,Sugar,Madurai,23,1104
+2026-09-01,Tea,Coimbatore,16,1920
+2026-09-01,Tea,Salem,15,1800
+2026-09-01,Tea,Madurai,16,1920
+2026-09-01,Biscuits,Coimbatore,36,1080
+2026-09-01,Biscuits,Salem,35,1050
+2026-09-01,Biscuits,Madurai,36,1080
+2026-09-01,Soap,Coimbatore,21,882
+2026-09-01,Soap,Salem,19,798
+2026-09-01,Soap,Madurai,21,882
+2026-09-02,Rice,Coimbatore,40,2480
+2026-09-02,Rice,Salem,40,2480
+2026-09-02,Rice,Madurai,40,2480
+2026-09-02,Cooking Oil,Coimbatore,12,2160
+2026-09-02,Cooking Oil,Salem,12,2160
+2026-09-02,Cooking Oil,Madurai,13,2340
+2026-09-02,Sugar,Coimbatore,26,1248
+2026-09-02,Sugar,Salem,23,1104
+2026-09-02,Sugar,Madurai,27,1296
+2026-09-02,Tea,Coimbatore,14,1680
+2026-09-02,Tea,Salem,15,1800
+2026-09-02,Tea,Madurai,15,1800
+2026-09-02,Biscuits,Coimbatore,34,1020
+2026-09-02,Biscuits,Salem,32,960
+2026-09-02,Biscuits,Madurai,37,1110
+2026-09-02,Soap,Coimbatore,19,798
+2026-09-02,Soap,Salem,19,798
+2026-09-02,Soap,Madurai,21,882
+2026-09-03,Rice,Coimbatore,39,2418
+2026-09-03,Rice,Salem,42,2604
+2026-09-03,Rice,Madurai,41,2542
+2026-09-03,Cooking Oil,Coimbatore,12,2160
+2026-09-03,Cooking Oil,Salem,11,1980
+2026-09-03,Cooking Oil,Madurai,13,2340
+2026-09-03,Sugar,Coimbatore,23,1104
+2026-09-03,Sugar,Salem,26,1248
+2026-09-03,Sugar,Madurai,25,1200
+2026-09-03,Tea,Coimbatore,16,1920
+2026-09-03,Tea,Salem,15,1800
+2026-09-03,Tea,Madurai,15,1800
+2026-09-03,Biscuits,Coimbatore,35,1050
+2026-09-03,Biscuits,Salem,37,1110
+2026-09-03,Biscuits,Madurai,33,990
+2026-09-03,Soap,Coimbatore,19,798
+2026-09-03,Soap,Salem,21,882
+2026-09-03,Soap,Madurai,19,798
+2026-09-04,Rice,Coimbatore,41,2542
+2026-09-04,Rice,Salem,40,2480
+2026-09-04,Rice,Madurai,40,2480
+2026-09-04,Cooking Oil,Coimbatore,12,2160
+2026-09-04,Cooking Oil,Salem,12,2160
+2026-09-04,Cooking Oil,Madurai,12,2160
+2026-09-04,Sugar,Coimbatore,26,1248
+2026-09-04,Sugar,Salem,24,1152
+2026-09-04,Sugar,Madurai,24,1152
+2026-09-04,Tea,Coimbatore,14,1680
+2026-09-04,Tea,Salem,14,1680
+2026-09-04,Tea,Madurai,14,1680
+2026-09-04,Biscuits,Coimbatore,35,1050
+2026-09-04,Biscuits,Salem,36,1080
+2026-09-04,Biscuits,Madurai,33,990
+2026-09-04,Soap,Coimbatore,19,798
+2026-09-04,Soap,Salem,20,840
+2026-09-04,Soap,Madurai,21,882
+2026-09-05,Rice,Coimbatore,56,3472
+2026-09-05,Rice,Salem,52,3224
+2026-09-05,Rice,Madurai,50,3100
+2026-09-05,Cooking Oil,Coimbatore,15,2700
+2026-09-05,Cooking Oil,Salem,15,2700
+2026-09-05,Cooking Oil,Madurai,15,2700
+2026-09-05,Sugar,Coimbatore,31,1488
+2026-09-05,Sugar,Salem,30,1440
+2026-09-05,Sugar,Madurai,33,1584
+2026-09-05,Tea,Coimbatore,19,2280
+2026-09-05,Tea,Salem,21,2520
+2026-09-05,Tea,Madurai,20,2400
+2026-09-05,Biscuits,Coimbatore,47,1410
+2026-09-05,Biscuits,Salem,43,1290
+2026-09-05,Biscuits,Madurai,48,1440
+2026-09-05,Soap,Coimbatore,26,1092
+2026-09-05,Soap,Salem,28,1176
+2026-09-05,Soap,Madurai,26,1092
+2026-09-06,Rice,Coimbatore,52,3224
+2026-09-06,Rice,Salem,52,3224
+2026-09-06,Rice,Madurai,49,3038
+2026-09-06,Cooking Oil,Coimbatore,14,2520
+2026-09-06,Cooking Oil,Salem,17,3060
+2026-09-06,Cooking Oil,Madurai,16,2880
+2026-09-06,Sugar,Coimbatore,34,1632
+2026-09-06,Sugar,Salem,32,1536
+2026-09-06,Sugar,Madurai,30,1440
+2026-09-06,Tea,Coimbatore,20,2400
+2026-09-06,Tea,Salem,18,2160
+2026-09-06,Tea,Madurai,18,2160
+2026-09-06,Biscuits,Coimbatore,46,1380
+2026-09-06,Biscuits,Salem,44,1320
+2026-09-06,Biscuits,Madurai,49,1470
+2026-09-06,Soap,Coimbatore,24,1008
+2026-09-06,Soap,Salem,27,1134
+2026-09-06,Soap,Madurai,26,1092
+2026-09-07,Rice,Coimbatore,42,2604
+2026-09-07,Rice,Salem,38,2356
+2026-09-07,Rice,Madurai,40,2480
+2026-09-07,Cooking Oil,Coimbatore,12,2160
+2026-09-07,Cooking Oil,Salem,12,2160
+2026-09-07,Cooking Oil,Madurai,13,2340
+2026-09-07,Sugar,Coimbatore,27,1296
+2026-09-07,Sugar,Salem,24,1152
+2026-09-07,Sugar,Madurai,25,1200
+2026-09-07,Tea,Coimbatore,15,1800
+2026-09-07,Tea,Salem,16,1920
+2026-09-07,Tea,Madurai,16,1920
+2026-09-07,Biscuits,Coimbatore,33,990
+2026-09-07,Biscuits,Salem,33,990
+2026-09-07,Biscuits,Madurai,36,1080
+2026-09-07,Soap,Coimbatore,19,798
+2026-09-07,Soap,Salem,19,798
+2026-09-07,Soap,Madurai,19,798
+2026-09-08,Rice,Coimbatore,37,2294
+2026-09-08,Rice,Salem,40,2480
+2026-09-08,Rice,Madurai,41,2542
+2026-09-08,Cooking Oil,Coimbatore,12,2160
+2026-09-08,Cooking Oil,Salem,11,1980
+2026-09-08,Cooking Oil,Madurai,12,2160
+2026-09-08,Sugar,Coimbatore,26,1248
+2026-09-08,Sugar,Salem,25,1200
+2026-09-08,Sugar,Madurai,26,1248
+2026-09-08,Tea,Coimbatore,16,1920
+2026-09-08,Tea,Salem,16,1920
+2026-09-08,Tea,Madurai,15,1800
+2026-09-08,Biscuits,Coimbatore,36,1080
+2026-09-08,Biscuits,Salem,37,1110
+2026-09-08,Biscuits,Madurai,35,1050
+2026-09-08,Soap,Coimbatore,20,840
+2026-09-08,Soap,Salem,20,840
+2026-09-08,Soap,Madurai,21,882
+2026-09-09,Rice,Coimbatore,42,2604
+2026-09-09,Rice,Salem,37,2294
+2026-09-09,Rice,Madurai,38,2356
+2026-09-09,Cooking Oil,Coimbatore,12,2160
+2026-09-09,Cooking Oil,Salem,12,2160
+2026-09-09,Cooking Oil,Madurai,12,2160
+2026-09-09,Sugar,Coimbatore,24,1152
+2026-09-09,Sugar,Salem,23,1104
+2026-09-09,Sugar,Madurai,26,1248
+2026-09-09,Tea,Coimbatore,15,1800
+2026-09-09,Tea,Salem,16,1920
+2026-09-09,Tea,Madurai,15,1800
+2026-09-09,Biscuits,Coimbatore,35,1050
+2026-09-09,Biscuits,Salem,33,990
+2026-09-09,Biscuits,Madurai,32,960
+2026-09-09,Soap,Coimbatore,20,840
+2026-09-09,Soap,Salem,19,798
+2026-09-09,Soap,Madurai,19,798
+2026-09-10,Rice,Coimbatore,37,2294
+2026-09-10,Rice,Salem,43,2666
+2026-09-10,Rice,Madurai,42,2604
+2026-09-10,Cooking Oil,Coimbatore,12,2160
+2026-09-10,Cooking Oil,Salem,13,2340
+2026-09-10,Cooking Oil,Madurai,13,2340
+2026-09-10,Sugar,Coimbatore,26,1248
+2026-09-10,Sugar,Salem,24,1152
+2026-09-10,Sugar,Madurai,23,1104
+2026-09-10,Tea,Coimbatore,16,1920
+2026-09-10,Tea,Salem,15,1800
+2026-09-10,Tea,Madurai,15,1800
+2026-09-10,Biscuits,Coimbatore,37,1110
+2026-09-10,Biscuits,Salem,33,990
+2026-09-10,Biscuits,Madurai,35,1050
+2026-09-10,Soap,Coimbatore,20,840
+2026-09-10,Soap,Salem,20,840
+2026-09-10,Soap,Madurai,19,798
+2026-09-11,Rice,Coimbatore,39,2418
+2026-09-11,Rice,Salem,39,2418
+2026-09-11,Rice,Madurai,41,2542
+2026-09-11,Cooking Oil,Coimbatore,13,2340
+2026-09-11,Cooking Oil,Salem,12,2160
+2026-09-11,Cooking Oil,Madurai,12,2160
+2026-09-11,Sugar,Coimbatore,24,1152
+2026-09-11,Sugar,Salem,27,1296
+2026-09-11,Sugar,Madurai,26,1248
+2026-09-11,Tea,Coimbatore,15,1800
+2026-09-11,Tea,Salem,15,1800
+2026-09-11,Tea,Madurai,15,1800
+2026-09-11,Biscuits,Coimbatore,34,1020
+2026-09-11,Biscuits,Salem,38,1140
+2026-09-11,Biscuits,Madurai,34,1020
+2026-09-11,Soap,Coimbatore,20,840
+2026-09-11,Soap,Salem,22,924
+2026-09-11,Soap,Madurai,21,882
+2026-09-12,Rice,Coimbatore,52,3224
+2026-09-12,Rice,Salem,51,3162
+2026-09-12,Rice,Madurai,49,3038
+2026-09-12,Cooking Oil,Coimbatore,15,2700
+2026-09-12,Cooking Oil,Salem,16,2880
+2026-09-12,Cooking Oil,Madurai,16,2880
+2026-09-12,Sugar,Coimbatore,34,1632
+2026-09-12,Sugar,Salem,31,1488
+2026-09-12,Sugar,Madurai,33,1584
+2026-09-12,Tea,Coimbatore,21,2520
+2026-09-12,Tea,Salem,19,2280
+2026-09-12,Tea,Madurai,20,2400
+2026-09-12,Biscuits,Coimbatore,43,1290
+2026-09-12,Biscuits,Salem,49,1470
+2026-09-12,Biscuits,Madurai,46,1380
+2026-09-12,Soap,Coimbatore,25,1050
+2026-09-12,Soap,Salem,25,1050
+2026-09-12,Soap,Madurai,26,1092
+2026-09-13,Rice,Coimbatore,52,3224
+2026-09-13,Rice,Salem,49,3038
+2026-09-13,Rice,Madurai,56,3472
+2026-09-13,Cooking Oil,Coimbatore,17,3060
+2026-09-13,Cooking Oil,Salem,16,2880
+2026-09-13,Cooking Oil,Madurai,15,2700
+2026-09-13,Sugar,Coimbatore,34,1632
+2026-09-13,Sugar,Salem,32,1536
+2026-09-13,Sugar,Madurai,34,1632
+2026-09-13,Tea,Coimbatore,20,2400
+2026-09-13,Tea,Salem,19,2280
+2026-09-13,Tea,Madurai,21,2520
+2026-09-13,Biscuits,Coimbatore,49,1470
+2026-09-13,Biscuits,Salem,44,1320
+2026-09-13,Biscuits,Madurai,46,1380
+2026-09-13,Soap,Coimbatore,26,1092
+2026-09-13,Soap,Salem,28,1176
+2026-09-13,Soap,Madurai,26,1092
+2026-09-14,Rice,Coimbatore,42,2604
+2026-09-14,Rice,Salem,42,2604
+2026-09-14,Rice,Madurai,39,2418
+2026-09-14,Cooking Oil,Coimbatore,13,2340
+2026-09-14,Cooking Oil,Salem,12,2160
+2026-09-14,Cooking Oil,Madurai,13,2340
+2026-09-14,Sugar,Coimbatore,25,1200
+2026-09-14,Sugar,Salem,26,1248
+2026-09-14,Sugar,Madurai,24,1152
+2026-09-14,Tea,Coimbatore,15,1800
+2026-09-14,Tea,Salem,15,1800
+2026-09-14,Tea,Madurai,16,1920
+2026-09-14,Biscuits,Coimbatore,35,1050
+2026-09-14,Biscuits,Salem,33,990
+2026-09-14,Biscuits,Madurai,35,1050
+2026-09-14,Soap,Coimbatore,20,840
+2026-09-14,Soap,Salem,20,840
+2026-09-14,Soap,Madurai,20,840
+2026-09-15,Rice,Coimbatore,40,2480
+2026-09-15,Rice,Salem,39,2418
+2026-09-15,Rice,Madurai,38,2356
+2026-09-15,Cooking Oil,Coimbatore,12,2160
+2026-09-15,Cooking Oil,Salem,12,2160
+2026-09-15,Cooking Oil,Madurai,11,1980
+2026-09-15,Sugar,Coimbatore,26,1248
+2026-09-15,Sugar,Salem,23,1104
+2026-09-15,Sugar,Madurai,26,1248
+2026-09-15,Tea,Coimbatore,15,1800
+2026-09-15,Tea,Salem,16,1920
+2026-09-15,Tea,Madurai,15,1800
+2026-09-15,Biscuits,Coimbatore,36,1080
+2026-09-15,Biscuits,Salem,37,1110
+2026-09-15,Biscuits,Madurai,38,1140
+2026-09-15,Soap,Coimbatore,20,840
+2026-09-15,Soap,Salem,19,798
+2026-09-15,Soap,Madurai,20,840
+2026-09-16,Rice,Coimbatore,41,2542
+2026-09-16,Rice,Salem,42,2604
+2026-09-16,Rice,Madurai,42,2604
+2026-09-16,Cooking Oil,Coimbatore,12,2160
+2026-09-16,Cooking Oil,Salem,12,2160
+2026-09-16,Cooking Oil,Madurai,12,2160
+2026-09-16,Sugar,Coimbatore,26,1248
+2026-09-16,Sugar,Salem,25,1200
+2026-09-16,Sugar,Madurai,26,1248
+2026-09-16,Tea,Coimbatore,14,1680
+2026-09-16,Tea,Salem,15,1800
+2026-09-16,Tea,Madurai,16,1920
+2026-09-16,Biscuits,Coimbatore,34,1020
+2026-09-16,Biscuits,Salem,36,1080
+2026-09-16,Biscuits,Madurai,36,1080
+2026-09-16,Soap,Coimbatore,21,882
+2026-09-16,Soap,Salem,21,882
+2026-09-16,Soap,Madurai,21,882
+2026-09-17,Rice,Coimbatore,39,2418
+2026-09-17,Rice,Salem,39,2418
+2026-09-17,Rice,Madurai,41,2542
+2026-09-17,Cooking Oil,Coimbatore,12,2160
+2026-09-17,Cooking Oil,Salem,13,2340
+2026-09-17,Cooking Oil,Madurai,11,1980
+2026-09-17,Sugar,Coimbatore,23,1104
+2026-09-17,Sugar,Salem,26,1248
+2026-09-17,Sugar,Madurai,27,1296
+2026-09-17,Tea,Coimbatore,16,1920
+2026-09-17,Tea,Salem,16,1920
+2026-09-17,Tea,Madurai,15,1800
+2026-09-17,Biscuits,Coimbatore,33,990
+2026-09-17,Biscuits,Salem,36,1080
+2026-09-17,Biscuits,Madurai,37,1110
+2026-09-17,Soap,Coimbatore,20,840
+2026-09-17,Soap,Salem,21,882
+2026-09-17,Soap,Madurai,21,882
+2026-09-18,Rice,Coimbatore,37,2294
+2026-09-18,Rice,Salem,42,2604
+2026-09-18,Rice,Madurai,39,2418
+2026-09-18,Cooking Oil,Coimbatore,12,2160
+2026-09-18,Cooking Oil,Salem,11,1980
+2026-09-18,Cooking Oil,Madurai,12,2160
+2026-09-18,Sugar,Coimbatore,25,1200
+2026-09-18,Sugar,Salem,26,1248
+2026-09-18,Sugar,Madurai,24,1152
+2026-09-18,Tea,Coimbatore,14,1680
+2026-09-18,Tea,Salem,16,1920
+2026-09-18,Tea,Madurai,15,1800
+2026-09-18,Biscuits,Coimbatore,34,1020
+2026-09-18,Biscuits,Salem,37,1110
+2026-09-18,Biscuits,Madurai,33,990
+2026-09-18,Soap,Coimbatore,20,840
+2026-09-18,Soap,Salem,19,798
+2026-09-18,Soap,Madurai,19,798
+2026-09-19,Rice,Coimbatore,48,2976
+2026-09-19,Rice,Salem,55,3410
+2026-09-19,Rice,Madurai,55,3410
+2026-09-19,Cooking Oil,Coimbatore,16,2880
+2026-09-19,Cooking Oil,Salem,15,2700
+2026-09-19,Cooking Oil,Madurai,15,2700
+2026-09-19,Sugar,Coimbatore,32,1536
+2026-09-19,Sugar,Salem,33,1584
+2026-09-19,Sugar,Madurai,33,1584
+2026-09-19,Tea,Coimbatore,19,2280
+2026-09-19,Tea,Salem,19,2280
+2026-09-19,Tea,Madurai,21,2520
+2026-09-19,Biscuits,Coimbatore,43,1290
+2026-09-19,Biscuits,Salem,45,1350
+2026-09-19,Biscuits,Madurai,45,1350
+2026-09-19,Soap,Coimbatore,25,1050
+2026-09-19,Soap,Salem,26,1092
+2026-09-19,Soap,Madurai,26,1092
+2026-09-20,Rice,Coimbatore,56,3472
+2026-09-20,Rice,Salem,50,3100
+2026-09-20,Rice,Madurai,56,3472
+2026-09-20,Cooking Oil,Coimbatore,16,2880
+2026-09-20,Cooking Oil,Salem,15,2700
+2026-09-20,Cooking Oil,Madurai,16,2880
+2026-09-20,Sugar,Coimbatore,33,1584
+2026-09-20,Sugar,Salem,34,1632
+2026-09-20,Sugar,Madurai,30,1440
+2026-09-20,Tea,Coimbatore,20,2400
+2026-09-20,Tea,Salem,19,2280
+2026-09-20,Tea,Madurai,21,2520
+2026-09-20,Biscuits,Coimbatore,44,1320
+2026-09-20,Biscuits,Salem,48,1440
+2026-09-20,Biscuits,Madurai,46,1380
+2026-09-20,Soap,Coimbatore,25,1050
+2026-09-20,Soap,Salem,27,1134
+2026-09-20,Soap,Madurai,27,1134
+2026-09-21,Rice,Coimbatore,41,2542
+2026-09-21,Rice,Salem,41,2542
+2026-09-21,Rice,Madurai,41,2542
+2026-09-21,Cooking Oil,Coimbatore,13,2340
+2026-09-21,Cooking Oil,Salem,12,2160
+2026-09-21,Cooking Oil,Madurai,13,2340
+2026-09-21,Sugar,Coimbatore,26,1248
+2026-09-21,Sugar,Salem,24,1152
+2026-09-21,Sugar,Madurai,25,1200
+2026-09-21,Tea,Coimbatore,15,1800
+2026-09-21,Tea,Salem,16,1920
+2026-09-21,Tea,Madurai,14,1680
+2026-09-21,Biscuits,Coimbatore,34,1020
+2026-09-21,Biscuits,Salem,36,1080
+2026-09-21,Biscuits,Madurai,33,990
+2026-09-21,Soap,Coimbatore,19,798
+2026-09-21,Soap,Salem,20,840
+2026-09-21,Soap,Madurai,22,924
+2026-09-22,Rice,Coimbatore,40,2480
+2026-09-22,Rice,Salem,43,2666
+2026-09-22,Rice,Madurai,42,2604
+2026-09-22,Cooking Oil,Coimbatore,12,2160
+2026-09-22,Cooking Oil,Salem,13,2340
+2026-09-22,Cooking Oil,Madurai,12,2160
+2026-09-22,Sugar,Coimbatore,26,1248
+2026-09-22,Sugar,Salem,26,1248
+2026-09-22,Sugar,Madurai,24,1152
+2026-09-22,Tea,Coimbatore,14,1680
+2026-09-22,Tea,Salem,16,1920
+2026-09-22,Tea,Madurai,14,1680
+2026-09-22,Biscuits,Coimbatore,38,1140
+2026-09-22,Biscuits,Salem,37,1110
+2026-09-22,Biscuits,Madurai,36,1080
+2026-09-22,Soap,Coimbatore,22,924
+2026-09-22,Soap,Salem,21,882
+2026-09-22,Soap,Madurai,21,882
+2026-09-23,Rice,Coimbatore,39,2418
+2026-09-23,Rice,Salem,42,2604
+2026-09-23,Rice,Madurai,37,2294
+2026-09-23,Cooking Oil,Coimbatore,12,2160
+2026-09-23,Cooking Oil,Salem,12,2160
+2026-09-23,Cooking Oil,Madurai,12,2160
+2026-09-23,Sugar,Coimbatore,26,1248
+2026-09-23,Sugar,Salem,25,1200
+2026-09-23,Sugar,Madurai,26,1248
+2026-09-23,Tea,Coimbatore,16,1920
+2026-09-23,Tea,Salem,14,1680
+2026-09-23,Tea,Madurai,14,1680
+2026-09-23,Biscuits,Coimbatore,32,960
+2026-09-23,Biscuits,Salem,37,1110
+2026-09-23,Biscuits,Madurai,35,1050
+2026-09-23,Soap,Coimbatore,21,882
+2026-09-23,Soap,Salem,19,798
+2026-09-23,Soap,Madurai,19,798
+2026-09-24,Rice,Coimbatore,42,2604
+2026-09-24,Rice,Salem,43,2666
+2026-09-24,Rice,Madurai,39,2418
+2026-09-24,Cooking Oil,Coimbatore,12,2160
+2026-09-24,Cooking Oil,Salem,11,1980
+2026-09-24,Cooking Oil,Madurai,13,2340
+2026-09-24,Sugar,Coimbatore,24,1152
+2026-09-24,Sugar,Salem,25,1200
+2026-09-24,Sugar,Madurai,23,1104
+2026-09-24,Tea,Coimbatore,16,1920
+2026-09-24,Tea,Salem,14,1680
+2026-09-24,Tea,Madurai,15,1800
+2026-09-24,Biscuits,Coimbatore,36,1080
+2026-09-24,Biscuits,Salem,36,1080
+2026-09-24,Biscuits,Madurai,37,1110
+2026-09-24,Soap,Coimbatore,20,840
+2026-09-24,Soap,Salem,21,882
+2026-09-24,Soap,Madurai,19,798
+2026-09-25,Rice,Coimbatore,39,2418
+2026-09-25,Rice,Salem,37,2294
+2026-09-25,Rice,Madurai,40,2480
+2026-09-25,Cooking Oil,Coimbatore,12,2160
+2026-09-25,Cooking Oil,Salem,13,2340
+2026-09-25,Cooking Oil,Madurai,11,1980
+2026-09-25,Sugar,Coimbatore,24,1152
+2026-09-25,Sugar,Salem,25,1200
+2026-09-25,Sugar,Madurai,27,1296
+2026-09-25,Tea,Coimbatore,16,1920
+2026-09-25,Tea,Salem,14,1680
+2026-09-25,Tea,Madurai,15,1800
+2026-09-25,Biscuits,Coimbatore,35,1050
+2026-09-25,Biscuits,Salem,38,1140
+2026-09-25,Biscuits,Madurai,34,1020
+2026-09-25,Soap,Coimbatore,20,840
+2026-09-25,Soap,Salem,19,798
+2026-09-25,Soap,Madurai,19,798
+2026-09-26,Rice,Coimbatore,55,3410
+2026-09-26,Rice,Salem,52,3224
+2026-09-26,Rice,Madurai,53,3286
+2026-09-26,Cooking Oil,Coimbatore,16,2880
+2026-09-26,Cooking Oil,Salem,16,2880
+2026-09-26,Cooking Oil,Madurai,14,2520
+2026-09-26,Sugar,Coimbatore,34,1632
+2026-09-26,Sugar,Salem,31,1488
+2026-09-26,Sugar,Madurai,31,1488
+2026-09-26,Tea,Coimbatore,20,2400
+2026-09-26,Tea,Salem,18,2160
+2026-09-26,Tea,Madurai,20,2400
+2026-09-26,Biscuits,Coimbatore,43,1290
+2026-09-26,Biscuits,Salem,43,1290
+2026-09-26,Biscuits,Madurai,48,1440
+2026-09-26,Soap,Coimbatore,25,1050
+2026-09-26,Soap,Salem,25,1050
+2026-09-26,Soap,Madurai,28,1176
+2026-09-27,Rice,Coimbatore,48,2976
+2026-09-27,Rice,Salem,55,3410
+2026-09-27,Rice,Madurai,49,3038
+2026-09-27,Cooking Oil,Coimbatore,15,2700
+2026-09-27,Cooking Oil,Salem,15,2700
+2026-09-27,Cooking Oil,Madurai,15,2700
+2026-09-27,Sugar,Coimbatore,33,1584
+2026-09-27,Sugar,Salem,30,1440
+2026-09-27,Sugar,Madurai,30,1440
+2026-09-27,Tea,Coimbatore,20,2400
+2026-09-27,Tea,Salem,19,2280
+2026-09-27,Tea,Madurai,19,2280
+2026-09-27,Biscuits,Coimbatore,43,1290
+2026-09-27,Biscuits,Salem,42,1260
+2026-09-27,Biscuits,Madurai,47,1410
+2026-09-27,Soap,Coimbatore,26,1092
+2026-09-27,Soap,Salem,27,1134
+2026-09-27,Soap,Madurai,26,1092
+2026-09-28,Rice,Coimbatore,42,2604
+2026-09-28,Rice,Salem,40,2480
+2026-09-28,Rice,Madurai,37,2294
+2026-09-28,Cooking Oil,Coimbatore,12,2160
+2026-09-28,Cooking Oil,Salem,13,2340
+2026-09-28,Cooking Oil,Madurai,11,1980
+2026-09-28,Sugar,Coimbatore,26,1248
+2026-09-28,Sugar,Salem,26,1248
+2026-09-28,Sugar,Madurai,25,1200
+2026-09-28,Tea,Coimbatore,15,1800
+2026-09-28,Tea,Salem,16,1920
+2026-09-28,Tea,Madurai,14,1680
+2026-09-28,Biscuits,Coimbatore,35,1050
+2026-09-28,Biscuits,Salem,34,1020
+2026-09-28,Biscuits,Madurai,36,1080
+2026-09-28,Soap,Coimbatore,20,840
+2026-09-28,Soap,Salem,21,882
+2026-09-28,Soap,Madurai,19,798
+2026-09-29,Rice,Coimbatore,37,2294
+2026-09-29,Rice,Salem,41,2542
+2026-09-29,Rice,Madurai,37,2294
+2026-09-29,Cooking Oil,Coimbatore,12,2160
+2026-09-29,Cooking Oil,Salem,12,2160
+2026-09-29,Cooking Oil,Madurai,12,2160
+2026-09-29,Sugar,Coimbatore,24,1152
+2026-09-29,Sugar,Salem,27,1296
+2026-09-29,Sugar,Madurai,25,1200
+2026-09-29,Tea,Coimbatore,15,1800
+2026-09-29,Tea,Salem,15,1800
+2026-09-29,Tea,Madurai,14,1680
+2026-09-29,Biscuits,Coimbatore,36,1080
+2026-09-29,Biscuits,Salem,37,1110
+2026-09-29,Biscuits,Madurai,36,1080
+2026-09-29,Soap,Coimbatore,21,882
+2026-09-29,Soap,Salem,21,882
+2026-09-29,Soap,Madurai,19,798
+2026-09-30,Rice,Coimbatore,40,2480
+2026-09-30,Rice,Salem,38,2356
+2026-09-30,Rice,Madurai,39,2418
+2026-09-30,Cooking Oil,Coimbatore,12,2160
+2026-09-30,Cooking Oil,Salem,12,2160
+2026-09-30,Cooking Oil,Madurai,11,1980
+2026-09-30,Sugar,Coimbatore,25,1200
+2026-09-30,Sugar,Salem,26,1248
+2026-09-30,Sugar,Madurai,24,1152
+2026-09-30,Tea,Coimbatore,14,1680
+2026-09-30,Tea,Salem,16,1920
+2026-09-30,Tea,Madurai,14,1680
+2026-09-30,Biscuits,Coimbatore,37,1110
+2026-09-30,Biscuits,Salem,33,990
+2026-09-30,Biscuits,Madurai,33,990
+2026-09-30,Soap,Coimbatore,21,882
+2026-09-30,Soap,Salem,21,882
+2026-09-30,Soap,Madurai,20,840
+2026-10-01,Rice,Coimbatore,22,1364
+2026-10-01,Rice,Salem,40,2480
+2026-10-01,Rice,Madurai,39,2418
+2026-10-01,Cooking Oil,Coimbatore,12,1800
+2026-10-01,Cooking Oil,Salem,12,1800
+2026-10-01,Cooking Oil,Madurai,13,1950
+2026-10-01,Sugar,Coimbatore,26,1248
+2026-10-01,Sugar,Salem,26,1248
+2026-10-01,Sugar,Madurai,26,1248
+2026-10-01,Tea,Coimbatore,16,1920
+2026-10-01,Tea,Salem,15,1800
+2026-10-01,Tea,Madurai,16,1920
+2026-10-01,Biscuits,Coimbatore,35,1050
+2026-10-01,Biscuits,Salem,33,990
+2026-10-01,Biscuits,Madurai,36,1080
+2026-10-01,Soap,Coimbatore,19,798
+2026-10-01,Soap,Salem,19,798
+2026-10-01,Soap,Madurai,21,882
+2026-10-02,Rice,Coimbatore,22,1364
+2026-10-02,Rice,Salem,42,2604
+2026-10-02,Rice,Madurai,40,2480
+2026-10-02,Cooking Oil,Coimbatore,13,1950
+2026-10-02,Cooking Oil,Salem,13,1950
+2026-10-02,Cooking Oil,Madurai,13,1950
+2026-10-02,Sugar,Coimbatore,26,1248
+2026-10-02,Sugar,Salem,25,1200
+2026-10-02,Sugar,Madurai,26,1248
+2026-10-02,Tea,Coimbatore,14,1680
+2026-10-02,Tea,Salem,16,1920
+2026-10-02,Tea,Madurai,18,2160
+2026-10-02,Biscuits,Coimbatore,34,1020
+2026-10-02,Biscuits,Salem,33,990
+2026-10-02,Biscuits,Madurai,36,1080
+2026-10-02,Soap,Coimbatore,19,798
+2026-10-02,Soap,Salem,19,798
+2026-10-02,Soap,Madurai,18,756
+2026-10-03,Rice,Coimbatore,30,1860
+2026-10-03,Rice,Salem,53,3286
+2026-10-03,Rice,Madurai,51,3162
+2026-10-03,Cooking Oil,Coimbatore,15,2250
+2026-10-03,Cooking Oil,Salem,16,2400
+2026-10-03,Cooking Oil,Madurai,15,2250
+2026-10-03,Sugar,Coimbatore,34,1632
+2026-10-03,Sugar,Salem,31,1488
+2026-10-03,Sugar,Madurai,32,1536
+2026-10-03,Tea,Coimbatore,19,2280
+2026-10-03,Tea,Salem,19,2280
+2026-10-03,Tea,Madurai,23,2760
+2026-10-03,Biscuits,Coimbatore,48,1440
+2026-10-03,Biscuits,Salem,46,1380
+2026-10-03,Biscuits,Madurai,42,1260
+2026-10-03,Soap,Coimbatore,24,1008
+2026-10-03,Soap,Salem,25,1050
+2026-10-03,Soap,Madurai,26,1092
+2026-10-04,Rice,Coimbatore,29,1798
+2026-10-04,Rice,Salem,50,3100
+2026-10-04,Rice,Madurai,53,3286
+2026-10-04,Cooking Oil,Coimbatore,16,2400
+2026-10-04,Cooking Oil,Salem,16,2400
+2026-10-04,Cooking Oil,Madurai,15,2250
+2026-10-04,Sugar,Coimbatore,34,1632
+2026-10-04,Sugar,Salem,30,1440
+2026-10-04,Sugar,Madurai,32,1536
+2026-10-04,Tea,Coimbatore,19,2280
+2026-10-04,Tea,Salem,20,2400
+2026-10-04,Tea,Madurai,22,2640
+2026-10-04,Biscuits,Coimbatore,47,1410
+2026-10-04,Biscuits,Salem,42,1260
+2026-10-04,Biscuits,Madurai,45,1350
+2026-10-04,Soap,Coimbatore,26,1092
+2026-10-04,Soap,Salem,24,1008
+2026-10-04,Soap,Madurai,25,1050
+2026-10-05,Rice,Coimbatore,21,1302
+2026-10-05,Rice,Salem,38,2356
+2026-10-05,Rice,Madurai,38,2356
+2026-10-05,Cooking Oil,Coimbatore,12,1800
+2026-10-05,Cooking Oil,Salem,11,1650
+2026-10-05,Cooking Oil,Madurai,13,1950
+2026-10-05,Sugar,Coimbatore,24,1152
+2026-10-05,Sugar,Salem,25,1200
+2026-10-05,Sugar,Madurai,26,1248
+2026-10-05,Tea,Coimbatore,15,1800
+2026-10-05,Tea,Salem,16,1920
+2026-10-05,Tea,Madurai,18,2160
+2026-10-05,Biscuits,Coimbatore,33,990
+2026-10-05,Biscuits,Salem,37,1110
+2026-10-05,Biscuits,Madurai,32,960
+2026-10-05,Soap,Coimbatore,18,756
+2026-10-05,Soap,Salem,21,882
+2026-10-05,Soap,Madurai,21,882
+2026-10-06,Rice,Coimbatore,22,1364
+2026-10-06,Rice,Salem,40,2480
+2026-10-06,Rice,Madurai,41,2542
+2026-10-06,Cooking Oil,Coimbatore,12,1800
+2026-10-06,Cooking Oil,Salem,12,1800
+2026-10-06,Cooking Oil,Madurai,11,1650
+2026-10-06,Sugar,Coimbatore,24,1152
+2026-10-06,Sugar,Salem,26,1248
+2026-10-06,Sugar,Madurai,25,1200
+2026-10-06,Tea,Coimbatore,16,1920
+2026-10-06,Tea,Salem,16,1920
+2026-10-06,Tea,Madurai,16,1920
+2026-10-06,Biscuits,Coimbatore,37,1110
+2026-10-06,Biscuits,Salem,34,1020
+2026-10-06,Biscuits,Madurai,35,1050
+2026-10-06,Soap,Coimbatore,20,840
+2026-10-06,Soap,Salem,20,840
+2026-10-06,Soap,Madurai,19,798
+2026-10-07,Rice,Coimbatore,21,1302
+2026-10-07,Rice,Salem,39,2418
+2026-10-07,Rice,Madurai,38,2356
+2026-10-07,Cooking Oil,Coimbatore,12,1800
+2026-10-07,Cooking Oil,Salem,12,1800
+2026-10-07,Cooking Oil,Madurai,12,1800
+2026-10-07,Sugar,Coimbatore,27,1296
+2026-10-07,Sugar,Salem,24,1152
+2026-10-07,Sugar,Madurai,26,1248
+2026-10-07,Tea,Coimbatore,16,1920
+2026-10-07,Tea,Salem,16,1920
+2026-10-07,Tea,Madurai,16,1920
+2026-10-07,Biscuits,Coimbatore,33,990
+2026-10-07,Biscuits,Salem,33,990
+2026-10-07,Biscuits,Madurai,36,1080
+2026-10-07,Soap,Coimbatore,21,882
+2026-10-07,Soap,Salem,20,840
+2026-10-07,Soap,Madurai,19,798
+2026-10-08,Rice,Coimbatore,23,1426
+2026-10-08,Rice,Salem,40,2480
+2026-10-08,Rice,Madurai,42,2604
+2026-10-08,Cooking Oil,Coimbatore,13,1950
+2026-10-08,Cooking Oil,Salem,12,1800
+2026-10-08,Cooking Oil,Madurai,13,1950
+2026-10-08,Sugar,Coimbatore,25,1200
+2026-10-08,Sugar,Salem,26,1248
+2026-10-08,Sugar,Madurai,25,1200
+2026-10-08,Tea,Coimbatore,16,1920
+2026-10-08,Tea,Salem,15,1800
+2026-10-08,Tea,Madurai,16,1920
+2026-10-08,Biscuits,Coimbatore,33,990
+2026-10-08,Biscuits,Salem,35,1050
+2026-10-08,Biscuits,Madurai,34,1020
+2026-10-08,Soap,Coimbatore,19,798
+2026-10-08,Soap,Salem,19,798
+2026-10-08,Soap,Madurai,20,840
+2026-10-09,Rice,Coimbatore,21,1302
+2026-10-09,Rice,Salem,40,2480
+2026-10-09,Rice,Madurai,37,2294
+2026-10-09,Cooking Oil,Coimbatore,13,1950
+2026-10-09,Cooking Oil,Salem,12,1800
+2026-10-09,Cooking Oil,Madurai,13,1950
+2026-10-09,Sugar,Coimbatore,26,1248
+2026-10-09,Sugar,Salem,25,1200
+2026-10-09,Sugar,Madurai,25,1200
+2026-10-09,Tea,Coimbatore,15,1800
+2026-10-09,Tea,Salem,15,1800
+2026-10-09,Tea,Madurai,18,2160
+2026-10-09,Biscuits,Coimbatore,37,1110
+2026-10-09,Biscuits,Salem,35,1050
+2026-10-09,Biscuits,Madurai,37,1110
+2026-10-09,Soap,Coimbatore,20,840
+2026-10-09,Soap,Salem,19,798
+2026-10-09,Soap,Madurai,20,840
+2026-10-10,Rice,Coimbatore,27,1674
+2026-10-10,Rice,Salem,48,2976
+2026-10-10,Rice,Madurai,49,3038
+2026-10-10,Cooking Oil,Coimbatore,17,2550
+2026-10-10,Cooking Oil,Salem,16,2400
+2026-10-10,Cooking Oil,Madurai,17,2550
+2026-10-10,Sugar,Coimbatore,33,1584
+2026-10-10,Sugar,Salem,31,1488
+2026-10-10,Sugar,Madurai,31,1488
+2026-10-10,Tea,Coimbatore,19,2280
+2026-10-10,Tea,Salem,19,2280
+2026-10-10,Tea,Madurai,22,2640
+2026-10-10,Biscuits,Coimbatore,43,1290
+2026-10-10,Biscuits,Salem,45,1350
+2026-10-10,Biscuits,Madurai,44,1320
+2026-10-10,Soap,Coimbatore,26,1092
+2026-10-10,Soap,Salem,25,1050
+2026-10-10,Soap,Madurai,26,1092
+2026-10-11,Rice,Coimbatore,30,1860
+2026-10-11,Rice,Salem,53,3286
+2026-10-11,Rice,Madurai,48,2976
+2026-10-11,Cooking Oil,Coimbatore,15,2250
+2026-10-11,Cooking Oil,Salem,17,2550
+2026-10-11,Cooking Oil,Madurai,16,2400
+2026-10-11,Sugar,Coimbatore,34,1632
+2026-10-11,Sugar,Salem,33,1584
+2026-10-11,Sugar,Madurai,35,1680
+2026-10-11,Tea,Coimbatore,21,2520
+2026-10-11,Tea,Salem,19,2280
+2026-10-11,Tea,Madurai,22,2640
+2026-10-11,Biscuits,Coimbatore,43,1290
+2026-10-11,Biscuits,Salem,44,1320
+2026-10-11,Biscuits,Madurai,49,1470
+2026-10-11,Soap,Coimbatore,27,1134
+2026-10-11,Soap,Salem,26,1092
+2026-10-11,Soap,Madurai,26,1092
+2026-10-12,Rice,Coimbatore,24,1488
+2026-10-12,Rice,Salem,39,2418
+2026-10-12,Rice,Madurai,39,2418
+2026-10-12,Cooking Oil,Coimbatore,13,1950
+2026-10-12,Cooking Oil,Salem,13,1950
+2026-10-12,Cooking Oil,Madurai,13,1950
+2026-10-12,Sugar,Coimbatore,26,1248
+2026-10-12,Sugar,Salem,26,1248
+2026-10-12,Sugar,Madurai,26,1248
+2026-10-12,Tea,Coimbatore,15,1800
+2026-10-12,Tea,Salem,15,1800
+2026-10-12,Tea,Madurai,17,2040
+2026-10-12,Biscuits,Coimbatore,34,1020
+2026-10-12,Biscuits,Salem,34,1020
+2026-10-12,Biscuits,Madurai,33,990
+2026-10-12,Soap,Coimbatore,19,798
+2026-10-12,Soap,Salem,21,882
+2026-10-12,Soap,Madurai,20,840
+2026-10-13,Rice,Coimbatore,21,1302
+2026-10-13,Rice,Salem,38,2356
+2026-10-13,Rice,Madurai,37,2294
+2026-10-13,Cooking Oil,Coimbatore,13,1950
+2026-10-13,Cooking Oil,Salem,12,1800
+2026-10-13,Cooking Oil,Madurai,13,1950
+2026-10-13,Sugar,Coimbatore,26,1248
+2026-10-13,Sugar,Salem,27,1296
+2026-10-13,Sugar,Madurai,23,1104
+2026-10-13,Tea,Coimbatore,15,1800
+2026-10-13,Tea,Salem,16,1920
+2026-10-13,Tea,Madurai,16,1920
+2026-10-13,Biscuits,Coimbatore,34,1020
+2026-10-13,Biscuits,Salem,33,990
+2026-10-13,Biscuits,Madurai,37,1110
+2026-10-13,Soap,Coimbatore,21,882
+2026-10-13,Soap,Salem,21,882
+2026-10-13,Soap,Madurai,19,798
+2026-10-14,Rice,Coimbatore,22,1364
+2026-10-14,Rice,Salem,39,2418
+2026-10-14,Rice,Madurai,41,2542
+2026-10-14,Cooking Oil,Coimbatore,12,1800
+2026-10-14,Cooking Oil,Salem,12,1800
+2026-10-14,Cooking Oil,Madurai,12,1800
+2026-10-14,Sugar,Coimbatore,26,1248
+2026-10-14,Sugar,Salem,25,1200
+2026-10-14,Sugar,Madurai,25,1200
+2026-10-14,Tea,Coimbatore,15,1800
+2026-10-14,Tea,Salem,16,1920
+2026-10-14,Tea,Madurai,17,2040
+2026-10-14,Biscuits,Coimbatore,37,1110
+2026-10-14,Biscuits,Salem,34,1020
+2026-10-14,Biscuits,Madurai,38,1140
+2026-10-14,Soap,Coimbatore,22,924
+2026-10-14,Soap,Salem,20,840
+2026-10-14,Soap,Madurai,19,798
+2026-10-15,Rice,Coimbatore,22,1364
+2026-10-15,Rice,Salem,40,2480
+2026-10-15,Rice,Madurai,43,2666
+2026-10-15,Cooking Oil,Coimbatore,13,1950
+2026-10-15,Cooking Oil,Salem,13,1950
+2026-10-15,Cooking Oil,Madurai,12,1800
+2026-10-15,Sugar,Coimbatore,24,1152
+2026-10-15,Sugar,Salem,26,1248
+2026-10-15,Sugar,Madurai,26,1248
+2026-10-15,Tea,Coimbatore,15,1800
+2026-10-15,Tea,Salem,14,1680
+2026-10-15,Tea,Madurai,18,2160
+2026-10-15,Biscuits,Coimbatore,37,1110
+2026-10-15,Biscuits,Salem,34,1020
+2026-10-15,Biscuits,Madurai,36,1080
+2026-10-15,Soap,Coimbatore,19,798
+2026-10-15,Soap,Salem,21,882
+2026-10-15,Soap,Madurai,19,798
+2026-10-16,Rice,Coimbatore,22,1364
+2026-10-16,Rice,Salem,43,2666
+2026-10-16,Rice,Madurai,38,2356
+2026-10-16,Cooking Oil,Coimbatore,12,1800
+2026-10-16,Cooking Oil,Salem,12,1800
+2026-10-16,Cooking Oil,Madurai,11,1650
+2026-10-16,Sugar,Coimbatore,23,1104
+2026-10-16,Sugar,Salem,25,1200
+2026-10-16,Sugar,Madurai,24,1152
+2026-10-16,Tea,Coimbatore,16,1920
+2026-10-16,Tea,Salem,15,1800
+2026-10-16,Tea,Madurai,16,1920
+2026-10-16,Biscuits,Coimbatore,37,1110
+2026-10-16,Biscuits,Salem,37,1110
+2026-10-16,Biscuits,Madurai,36,1080
+2026-10-16,Soap,Coimbatore,21,882
+2026-10-16,Soap,Salem,19,798
+2026-10-16,Soap,Madurai,19,798
+2026-10-17,Rice,Coimbatore,23,1426
+2026-10-17,Rice,Salem,40,2480
+2026-10-17,Rice,Madurai,37,2294
+2026-10-17,Cooking Oil,Coimbatore,12,1800
+2026-10-17,Cooking Oil,Salem,12,1800
+2026-10-17,Cooking Oil,Madurai,11,1650
+2026-10-17,Sugar,Coimbatore,23,1104
+2026-10-17,Sugar,Salem,23,1104
+2026-10-17,Sugar,Madurai,26,1248
+2026-10-17,Tea,Coimbatore,15,1800
+2026-10-17,Tea,Salem,15,1800
+2026-10-17,Tea,Madurai,16,1920
+2026-10-17,Biscuits,Coimbatore,32,960
+2026-10-17,Biscuits,Salem,33,990
+2026-10-17,Biscuits,Madurai,33,990
+2026-10-17,Soap,Coimbatore,18,756
+2026-10-17,Soap,Salem,19,798
+2026-10-17,Soap,Madurai,20,840
+2026-10-18,Rice,Coimbatore,21,1302
+2026-10-18,Rice,Salem,37,2294
+2026-10-18,Rice,Madurai,42,2604
+2026-10-18,Cooking Oil,Coimbatore,12,1800
+2026-10-18,Cooking Oil,Salem,11,1650
+2026-10-18,Cooking Oil,Madurai,12,1800
+2026-10-18,Sugar,Coimbatore,23,1104
+2026-10-18,Sugar,Salem,23,1104
+2026-10-18,Sugar,Madurai,24,1152
+2026-10-18,Tea,Coimbatore,15,1800
+2026-10-18,Tea,Salem,14,1680
+2026-10-18,Tea,Madurai,16,1920
+2026-10-18,Biscuits,Coimbatore,35,1050
+2026-10-18,Biscuits,Salem,32,960
+2026-10-18,Biscuits,Madurai,37,1110
+2026-10-18,Soap,Coimbatore,18,756
+2026-10-18,Soap,Salem,20,840
+2026-10-18,Soap,Madurai,20,840
+2026-10-19,Rice,Coimbatore,24,1488
+2026-10-19,Rice,Salem,40,2480
+2026-10-19,Rice,Madurai,39,2418
+2026-10-19,Cooking Oil,Coimbatore,12,1800
+2026-10-19,Cooking Oil,Salem,13,1950
+2026-10-19,Cooking Oil,Madurai,13,1950
+2026-10-19,Sugar,Coimbatore,24,1152
+2026-10-19,Sugar,Salem,23,1104
+2026-10-19,Sugar,Madurai,26,1248
+2026-10-19,Tea,Coimbatore,15,1800
+2026-10-19,Tea,Salem,16,1920
+2026-10-19,Tea,Madurai,17,2040
+2026-10-19,Biscuits,Coimbatore,37,1110
+2026-10-19,Biscuits,Salem,36,1080
+2026-10-19,Biscuits,Madurai,34,1020
+2026-10-19,Soap,Coimbatore,19,798
+2026-10-19,Soap,Salem,20,840
+2026-10-19,Soap,Madurai,21,882
+2026-10-20,Rice,Coimbatore,21,1302
+2026-10-20,Rice,Salem,42,2604
+2026-10-20,Rice,Madurai,40,2480
+2026-10-20,Cooking Oil,Coimbatore,13,1950
+2026-10-20,Cooking Oil,Salem,13,1950
+2026-10-20,Cooking Oil,Madurai,13,1950
+2026-10-20,Sugar,Coimbatore,23,1104
+2026-10-20,Sugar,Salem,26,1248
+2026-10-20,Sugar,Madurai,25,1200
+2026-10-20,Tea,Coimbatore,15,1800
+2026-10-20,Tea,Salem,14,1680
+2026-10-20,Tea,Madurai,16,1920
+2026-10-20,Biscuits,Coimbatore,32,960
+2026-10-20,Biscuits,Salem,37,1110
+2026-10-20,Biscuits,Madurai,35,1050
+2026-10-20,Soap,Coimbatore,22,924
+2026-10-20,Soap,Salem,20,840
+2026-10-20,Soap,Madurai,19,798
+2026-10-21,Rice,Coimbatore,23,1426
+2026-10-21,Rice,Salem,38,2356
+2026-10-21,Rice,Madurai,39,2418
+2026-10-21,Cooking Oil,Coimbatore,13,1950
+2026-10-21,Cooking Oil,Salem,13,1950
+2026-10-21,Cooking Oil,Madurai,12,1800
+2026-10-21,Sugar,Coimbatore,23,1104
+2026-10-21,Sugar,Salem,24,1152
+2026-10-21,Sugar,Madurai,27,1296
+2026-10-21,Tea,Coimbatore,16,1920
+2026-10-21,Tea,Salem,16,1920
+2026-10-21,Tea,Madurai,16,1920
+2026-10-21,Biscuits,Coimbatore,38,1140
+2026-10-21,Biscuits,Salem,35,1050
+2026-10-21,Biscuits,Madurai,35,1050
+2026-10-21,Soap,Coimbatore,21,882
+2026-10-21,Soap,Salem,20,840
+2026-10-21,Soap,Madurai,21,882
+2026-10-22,Rice,Coimbatore,23,1426
+2026-10-22,Rice,Salem,37,2294
+2026-10-22,Rice,Madurai,41,2542
+2026-10-22,Cooking Oil,Coimbatore,13,1950
+2026-10-22,Cooking Oil,Salem,12,1800
+2026-10-22,Cooking Oil,Madurai,12,1800
+2026-10-22,Sugar,Coimbatore,23,1104
+2026-10-22,Sugar,Salem,26,1248
+2026-10-22,Sugar,Madurai,24,1152
+2026-10-22,Tea,Coimbatore,15,1800
+2026-10-22,Tea,Salem,15,1800
+2026-10-22,Tea,Madurai,17,2040
+2026-10-22,Biscuits,Coimbatore,34,1020
+2026-10-22,Biscuits,Salem,32,960
+2026-10-22,Biscuits,Madurai,37,1110
+2026-10-22,Soap,Coimbatore,20,840
+2026-10-22,Soap,Salem,22,924
+2026-10-22,Soap,Madurai,19,798
+2026-10-23,Rice,Coimbatore,24,1488
+2026-10-23,Rice,Salem,43,2666
+2026-10-23,Rice,Madurai,37,2294
+2026-10-23,Cooking Oil,Coimbatore,13,1950
+2026-10-23,Cooking Oil,Salem,12,1800
+2026-10-23,Cooking Oil,Madurai,13,1950
+2026-10-23,Sugar,Coimbatore,26,1248
+2026-10-23,Sugar,Salem,27,1296
+2026-10-23,Sugar,Madurai,24,1152
+2026-10-23,Tea,Coimbatore,15,1800
+2026-10-23,Tea,Salem,16,1920
+2026-10-23,Tea,Madurai,16,1920
+2026-10-23,Biscuits,Coimbatore,33,990
+2026-10-23,Biscuits,Salem,37,1110
+2026-10-23,Biscuits,Madurai,34,1020
+2026-10-23,Soap,Coimbatore,20,840
+2026-10-23,Soap,Salem,20,840
+2026-10-23,Soap,Madurai,20,840
+2026-10-24,Rice,Coimbatore,22,1364
+2026-10-24,Rice,Salem,42,2604
+2026-10-24,Rice,Madurai,38,2356
+2026-10-24,Cooking Oil,Coimbatore,13,1950
+2026-10-24,Cooking Oil,Salem,12,1800
+2026-10-24,Cooking Oil,Madurai,12,1800
+2026-10-24,Sugar,Coimbatore,24,1152
+2026-10-24,Sugar,Salem,25,1200
+2026-10-24,Sugar,Madurai,23,1104
+2026-10-24,Tea,Coimbatore,14,1680
+2026-10-24,Tea,Salem,15,1800
+2026-10-24,Tea,Madurai,16,1920
+2026-10-24,Biscuits,Coimbatore,34,1020
+2026-10-24,Biscuits,Salem,34,1020
+2026-10-24,Biscuits,Madurai,33,990
+2026-10-24,Soap,Coimbatore,19,798
+2026-10-24,Soap,Salem,19,798
+2026-10-24,Soap,Madurai,21,882
+2026-10-25,Rice,Coimbatore,21,1302
+2026-10-25,Rice,Salem,42,2604
+2026-10-25,Rice,Madurai,39,2418
+2026-10-25,Cooking Oil,Coimbatore,11,1650
+2026-10-25,Cooking Oil,Salem,13,1950
+2026-10-25,Cooking Oil,Madurai,12,1800
+2026-10-25,Sugar,Coimbatore,26,1248
+2026-10-25,Sugar,Salem,24,1152
+2026-10-25,Sugar,Madurai,23,1104
+2026-10-25,Tea,Coimbatore,15,1800
+2026-10-25,Tea,Salem,15,1800
+2026-10-25,Tea,Madurai,16,1920
+2026-10-25,Biscuits,Coimbatore,33,990
+2026-10-25,Biscuits,Salem,32,960
+2026-10-25,Biscuits,Madurai,34,1020
+2026-10-25,Soap,Coimbatore,21,882
+2026-10-25,Soap,Salem,21,882
+2026-10-25,Soap,Madurai,20,840
+2026-10-26,Rice,Coimbatore,24,1488
+2026-10-26,Rice,Salem,41,2542
+2026-10-26,Rice,Madurai,42,2604
+2026-10-26,Cooking Oil,Coimbatore,12,1800
+2026-10-26,Cooking Oil,Salem,12,1800
+2026-10-26,Cooking Oil,Madurai,12,1800
+2026-10-26,Sugar,Coimbatore,24,1152
+2026-10-26,Sugar,Salem,26,1248
+2026-10-26,Sugar,Madurai,23,1104
+2026-10-26,Tea,Coimbatore,15,1800
+2026-10-26,Tea,Salem,15,1800
+2026-10-26,Tea,Madurai,18,2160
+2026-10-26,Biscuits,Coimbatore,35,1050
+2026-10-26,Biscuits,Salem,36,1080
+2026-10-26,Biscuits,Madurai,33,990
+2026-10-26,Soap,Coimbatore,19,798
+2026-10-26,Soap,Salem,22,924
+2026-10-26,Soap,Madurai,21,882
+2026-10-27,Rice,Coimbatore,22,1364
+2026-10-27,Rice,Salem,42,2604
+2026-10-27,Rice,Madurai,42,2604
+2026-10-27,Cooking Oil,Coimbatore,12,1800
+2026-10-27,Cooking Oil,Salem,13,1950
+2026-10-27,Cooking Oil,Madurai,13,1950
+2026-10-27,Sugar,Coimbatore,25,1200
+2026-10-27,Sugar,Salem,26,1248
+2026-10-27,Sugar,Madurai,24,1152
+2026-10-27,Tea,Coimbatore,16,1920
+2026-10-27,Tea,Salem,16,1920
+2026-10-27,Tea,Madurai,17,2040
+2026-10-27,Biscuits,Coimbatore,33,990
+2026-10-27,Biscuits,Salem,38,1140
+2026-10-27,Biscuits,Madurai,35,1050
+2026-10-27,Soap,Coimbatore,21,882
+2026-10-27,Soap,Salem,19,798
+2026-10-27,Soap,Madurai,19,798
+2026-10-28,Rice,Coimbatore,21,1302
+2026-10-28,Rice,Salem,38,2356
+2026-10-28,Rice,Madurai,39,2418
+2026-10-28,Cooking Oil,Coimbatore,13,1950
+2026-10-28,Cooking Oil,Salem,12,1800
+2026-10-28,Cooking Oil,Madurai,13,1950
+2026-10-28,Sugar,Coimbatore,27,1296
+2026-10-28,Sugar,Salem,26,1248
+2026-10-28,Sugar,Madurai,24,1152
+2026-10-28,Tea,Coimbatore,15,1800
+2026-10-28,Tea,Salem,15,1800
+2026-10-28,Tea,Madurai,16,1920
+2026-10-28,Biscuits,Coimbatore,34,1020
+2026-10-28,Biscuits,Salem,35,1050
+2026-10-28,Biscuits,Madurai,35,1050
+2026-10-28,Soap,Coimbatore,19,798
+2026-10-28,Soap,Salem,21,882
+2026-10-28,Soap,Madurai,19,798
+2026-10-29,Rice,Coimbatore,23,1426
+2026-10-29,Rice,Salem,41,2542
+2026-10-29,Rice,Madurai,41,2542
+2026-10-29,Cooking Oil,Coimbatore,13,1950
+2026-10-29,Cooking Oil,Salem,12,1800
+2026-10-29,Cooking Oil,Madurai,13,1950
+2026-10-29,Sugar,Coimbatore,23,1104
+2026-10-29,Sugar,Salem,23,1104
+2026-10-29,Sugar,Madurai,26,1248
+2026-10-29,Tea,Coimbatore,15,1800
+2026-10-29,Tea,Salem,15,1800
+2026-10-29,Tea,Madurai,18,2160
+2026-10-29,Biscuits,Coimbatore,35,1050
+2026-10-29,Biscuits,Salem,36,1080
+2026-10-29,Biscuits,Madurai,35,1050
+2026-10-29,Soap,Coimbatore,20,840
+2026-10-29,Soap,Salem,19,798
+2026-10-29,Soap,Madurai,21,882
+2026-10-30,Rice,Coimbatore,22,1364
+2026-10-30,Rice,Salem,42,2604
+2026-10-30,Rice,Madurai,41,2542
+2026-10-30,Cooking Oil,Coimbatore,12,1800
+2026-10-30,Cooking Oil,Salem,12,1800
+2026-10-30,Cooking Oil,Madurai,11,1650
+2026-10-30,Sugar,Coimbatore,25,1200
+2026-10-30,Sugar,Salem,25,1200
+2026-10-30,Sugar,Madurai,24,1152
+2026-10-30,Tea,Coimbatore,15,1800
+2026-10-30,Tea,Salem,15,1800
+2026-10-30,Tea,Madurai,17,2040
+2026-10-30,Biscuits,Coimbatore,36,1080
+2026-10-30,Biscuits,Salem,37,1110
+2026-10-30,Biscuits,Madurai,38,1140
+2026-10-30,Soap,Coimbatore,19,798
+2026-10-30,Soap,Salem,20,840
+2026-10-30,Soap,Madurai,20,840
+2026-10-31,Rice,Coimbatore,28,1736
+2026-10-31,Rice,Salem,52,3224
+2026-10-31,Rice,Madurai,50,3100
+2026-10-31,Cooking Oil,Coimbatore,15,2250
+2026-10-31,Cooking Oil,Salem,15,2250
+2026-10-31,Cooking Oil,Madurai,16,2400
+2026-10-31,Sugar,Coimbatore,32,1536
+2026-10-31,Sugar,Salem,33,1584
+2026-10-31,Sugar,Madurai,31,1488
+2026-10-31,Tea,Coimbatore,21,2520
+2026-10-31,Tea,Salem,18,2160
+2026-10-31,Tea,Madurai,21,2520
+2026-10-31,Biscuits,Coimbatore,46,1380
+2026-10-31,Biscuits,Salem,44,1320
+2026-10-31,Biscuits,Madurai,47,1410
+2026-10-31,Soap,Coimbatore,26,1092
+2026-10-31,Soap,Salem,26,1092
+2026-10-31,Soap,Madurai,26,1092

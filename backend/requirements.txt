@@ -1,0 +1,14 @@
+# Runtime only. Test and audit tools live in requirements-dev.txt so they never reach a server.
+fastapi==0.116.1
+starlette==0.47.3
+uvicorn==0.35.0
+pydantic==2.11.7
+python-multipart==0.0.20
+SQLAlchemy==2.0.43
+PyJWT==2.10.1
+bcrypt==4.3.0
+python-dotenv==1.1.1
+pandas==2.3.2
+numpy==2.3.2
+reportlab==4.4.3
+pillow==11.3.0

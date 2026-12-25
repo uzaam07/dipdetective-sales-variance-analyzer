@@ -1,0 +1,19 @@
+# secrets and local data: never commit these
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite
+*.sqlite3
+*.pem
+*.key
+*.log
+# tooling
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.venv/
+node_modules/
+dist/
+.hallmark/
+.DS_Store
